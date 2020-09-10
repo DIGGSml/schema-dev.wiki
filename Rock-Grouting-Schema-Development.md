@@ -1,11 +1,12 @@
 # Expansion of DIGGS Schema for Rock Grouting Data Transfer
 
+**Sponsored by the DFI International Grouting Committee**
+
 Allen Cadden  
 Principal Investigator and Project Manager  
 Geo-Institute of ASCE, DIGGS Committee Chair  
 
 
-**Sponsored by the DFI International Grouting Committee**
 
 ## Overview
 
@@ -18,6 +19,18 @@ Given that the core of the current system was built to capture geotechnical data
 This project request seeks to begin the integration of DFI technologies into this data transfer format and establish methods and authorities to manage the open source scheme in the future. Using relatively straight forward rock grouting procedures as a model, DFI members will become familiar with the DIGGS based scheme and will create a baseline upon which many other DFI technologies can be readily built into the system.
 
 Once the rock grouting scheme is established, every step of the process can be documented and data handling expedited. From the drilling of the hole with monitoring while drilling data capture already in place on many drills, to packer setting and water testing data, to grout injection and mix properties, to closure tests, the data can flow efficiently if every step of the process using a common format. Currently, many of the steps required paper capture, downloading of data from loggers, translation in spreadsheets or CSV file formats, and manipulation from one software package to another to achieve the proper interpretation and visualization. With this common structure, the data will be entered once and never touched again where time is wasted and errors are introduced.
+
+
+## Workshops
+
+Online workshop on the development of the rock grouting schema
+
+
+### Day 1 - Thursday, Sep 10 2020
+
+1. Introduction by Allen Cadden ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20Rock%20Grouting%20Introduction.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20Rock%20Grouting%20Intro-AC.mp4))
+
+
 
 
 ## Example Forms and Data
