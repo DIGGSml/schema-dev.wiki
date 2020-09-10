@@ -7,6 +7,12 @@ Principal Investigator and Project Manager
 Geo-Institute of ASCE, DIGGS Committee Chair  
 
 
+**Table of Contents**
+
+1. [Overview](#overview)
+2. Workshops
+  a. Day 1
+
 
 ## Overview
 
