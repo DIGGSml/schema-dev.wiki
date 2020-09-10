@@ -20,11 +20,17 @@ This project request seeks to begin the integration of DFI technologies into thi
 Once the rock grouting scheme is established, every step of the process can be documented and data handling expedited. From the drilling of the hole with monitoring while drilling data capture already in place on many drills, to packer setting and water testing data, to grout injection and mix properties, to closure tests, the data can flow efficiently if every step of the process using a common format. Currently, many of the steps required paper capture, downloading of data from loggers, translation in spreadsheets or CSV file formats, and manipulation from one software package to another to achieve the proper interpretation and visualization. With this common structure, the data will be entered once and never touched again where time is wasted and errors are introduced.
 
 
-## Related Files
+## Example Forms and Data
 
 _(click on the link to download)_
 
-* [Grouting Log](https://storage.googleapis.com/diggs/Grouting_Log.pdf)
+* [Grouting Log](https://storage.googleapis.com/diggs/rockgrouting/Grouting%20Log.pdf)
+* [AGS Draft Rock Grouting](https://storage.googleapis.com/diggs/rockgrouting/AGS%20Draft%20Rock%20Grouting%20-%20Construction%20Groups.pdf)
+* [Trend Data: Grouting Operation](https://storage.googleapis.com/diggs/rockgrouting/D0870S%20G%20Uncased-1%20(38.3).pdf)
+* [Drilling Grouting Database](https://storage.googleapis.com/diggs/rockgrouting/Drilling%20Grouting%20Database.pdf)
+* [Initial Grouting Database](https://storage.googleapis.com/diggs/rockgrouting/Initial%20Grouting%20Database.pdf)
+* [Overburden Drilling Grouting Database](https://storage.googleapis.com/diggs/rockgrouting/Overburden%20Drilling%20Grouting%20Database.pdf)
+* [Mix Design](https://storage.googleapis.com/diggs/rockgrouting/MixDesign.pdf)
 
 
 ## Field Property Elements
