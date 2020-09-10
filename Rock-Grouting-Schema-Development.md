@@ -10,8 +10,8 @@ Geo-Institute of ASCE, DIGGS Committee Chair
 **Table of Contents**
 
 1. [Overview](#overview)
-2. Workshops
-    a. Day 1
+2. Workshops  
+    * [Day 1 - Thursday, Sep 10 2020](#day-1---thursday-sep-10-2020)
 3. [Example Forms and Data](#example-forms-and-data)
 
 
@@ -42,8 +42,6 @@ Online workshop on the development of the rock grouting schema
 
 
 ## Example Forms and Data
-
-_(click on the link to download)_
 
 * [Grouting Log](https://storage.googleapis.com/diggs/rockgrouting/Grouting%20Log.pdf)
 * [AGS Draft Rock Grouting](https://storage.googleapis.com/diggs/rockgrouting/AGS%20Draft%20Rock%20Grouting%20-%20Construction%20Groups.pdf)
