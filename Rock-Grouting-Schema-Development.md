@@ -13,6 +13,7 @@ Geo-Institute of ASCE, DIGGS Committee Chair
 2. Workshops  
     * [Day 1 - Thursday, Sep 10 2020](#day-1---thursday-sep-10-2020)
     * [Day 2 - Friday, Sep 11 2020](#day-2---friday-sep-11-2020)
+    * [Day 3 - Wednesday, Oct 7 2020](#day-3---wednesday-oct-7-2020)
 3. [Example Forms and Data](#example-forms-and-data)
 
 
@@ -38,17 +39,21 @@ Online workshop on the development of the rock grouting schema
 ### Day 1 - Thursday, Sep 10 2020
 
 1. Introduction *by Allen Cadden* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20Rock%20Grouting%20Introduction.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20Rock%20Grouting%20Intro-AC.mp4))
-2. What is DIGGS? *by Dan Ponti* ([video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(1)%20Intro%20DP.mp4))
-3. DIGGS 101 *by Dan Ponti* ([video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(2)%20101%20DP.mp4))
-4. Document information, Project, Sampling Feature *by Dan Ponti* ([video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(3)%20Document-Project-SamplingFeatures%20DP.mp4))
-5. Sampling activity, Sample, Observation *by Dan Ponti* ([video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(4)%20Samples%20DP.mp4))
-6. Measurement *by Dan Ponti* ([video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(5)%20Measurements%20DP.mp4))
-7. Extending DIGGS for Rock Grouting *by Dan Ponti* ([video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(6)%20Extending%20DIGGS%20for%20Rock%20Grouting%20DP.mp4))
+2. What is DIGGS? *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(1)%20What%20is%20DIGGS.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(1)%20Intro%20DP.mp4))
+3. DIGGS 101 *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(2)%20101.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(2)%20101%20DP.mp4))
+4. Document information, Project, Sampling Feature *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(3)%20Document%20Information.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(3)%20Document-Project-SamplingFeatures%20DP.mp4))
+5. Sampling activity, Sample, Observation *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(4)%20Sampling.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(4)%20Samples%20DP.mp4))
+6. Measurement *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(5)%20Measurements.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(5)%20Measurements%20DP.mp4))
+7. Extending DIGGS for Rock Grouting *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(6)%20Rock%20Grouting.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(6)%20Extending%20DIGGS%20for%20Rock%20Grouting%20DP.mp4))
 
 
 ### Day 2 - Friday, Sep 11 2020
 
-* [Workshop Notes](https://storage.googleapis.com/diggs/rockgrouting/20200911%20Rock%20Grout%20Workshop2%20Notes.pdf)
+* [Workshop Notes](https://storage.googleapis.com/diggs/rockgrouting/20200911%20Rock%20Grout%20Workshop2%20Notes.pdf), [slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200911%20DIGGS%20Rock%20Grouting%20-%20Workshop%202.pdf)
+
+
+### Day 3 - Wednesday, Oct 7 2020
+* Rock Grouting Schema Design (v1.0) *by Dan Ponti* ([video recording part 1](https://storage.googleapis.com/diggs/rockgrouting/20201007%20DIGGS%20RockGrout%20Workshop%203%20Part%201.mp4), [video recording part 2](https://storage.googleapis.com/diggs/rockgrouting/20201007%20DIGGS%20RockGrout%20Workshop%203%20Part%202.mp4), [slide deck](https://storage.googleapis.com/diggs/rockgrouting/20201007%20DIGGS%20Rock%20Grouting%20Schema%20-%20Workshop%203.pdf))
 
 
 ## Example Forms and Data
