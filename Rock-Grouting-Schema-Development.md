@@ -56,8 +56,9 @@ Online workshop on the development of the rock grouting schema
 * Rock Grouting Schema Design (v1.0) *by Dan Ponti* ([video recording part 1](https://storage.googleapis.com/diggs/rockgrouting/20201007%20DIGGS%20RockGrout%20Workshop%203%20Part%201.mp4), [video recording part 2](https://storage.googleapis.com/diggs/rockgrouting/20201007%20DIGGS%20RockGrout%20Workshop%203%20Part%202.mp4), [slide deck](https://storage.googleapis.com/diggs/rockgrouting/20201007%20DIGGS%20Rock%20Grouting%20Schema%20-%20Workshop%203.pdf))
 
 
-## Example Forms and Data
+## Example Forms, Data and References
 
+* [Donald A. Bruce, Glossary of Grouting Terminology](https://storage.googleapis.com/diggs/rockgrouting/20201019%20glossaryofgroutingterminology.pdf)
 * [Grouting Log](https://storage.googleapis.com/diggs/rockgrouting/Grouting%20Log.pdf)
 * [AGS Draft Rock Grouting](https://storage.googleapis.com/diggs/rockgrouting/AGS%20Draft%20Rock%20Grouting%20-%20Construction%20Groups.pdf)
 * [Trend Data: Grouting Operation](https://storage.googleapis.com/diggs/rockgrouting/D0870S%20G%20Uncased-1%20(38.3).pdf)
