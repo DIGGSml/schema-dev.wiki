@@ -14,6 +14,7 @@ Geo-Institute of ASCE, DIGGS Committee Chair
     * [Day 1 - Thursday, Sep 10 2020](#day-1---thursday-sep-10-2020)
     * [Day 2 - Friday, Sep 11 2020](#day-2---friday-sep-11-2020)
     * [Day 3 - Wednesday, Oct 7 2020](#day-3---wednesday-oct-7-2020)
+    * [Day 4 - Wednesday, Nov 18 2020](#day-4---wednesday-nov-18-2020)
 3. [Example Forms and Data](#example-forms-and-data)
 
 
@@ -55,6 +56,8 @@ Online workshop on the development of the rock grouting schema
 ### Day 3 - Wednesday, Oct 7 2020
 * Rock Grouting Schema Design (v1.0) *by Dan Ponti* ([video recording part 1](https://storage.googleapis.com/diggs/rockgrouting/20201007%20DIGGS%20RockGrout%20Workshop%203%20Part%201.mp4), [video recording part 2](https://storage.googleapis.com/diggs/rockgrouting/20201007%20DIGGS%20RockGrout%20Workshop%203%20Part%202.mp4), [slide deck](https://storage.googleapis.com/diggs/rockgrouting/20201007%20DIGGS%20Rock%20Grouting%20Schema%20-%20Workshop%203.pdf))
 
+### Day 4 - Wednesday, Nov 18 2020
+* [Rock Grouting Object Definitions](https://storage.googleapis.com/diggs/rockgrouting/20201118%20DIGGS%20RockGroutingObjectDefinitions.xlsx)
 
 ## Example Forms, Data and References
 
