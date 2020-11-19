@@ -58,6 +58,7 @@ Online workshop on the development of the rock grouting schema
 
 ### Day 4 - Wednesday, Nov 18 2020
 * [Rock Grouting Object Definitions](https://storage.googleapis.com/diggs/rockgrouting/20201118%20DIGGS%20RockGroutingObjectDefinitions.xlsx)
+* [Wrap-up presentation](https://storage.googleapis.com/diggs/rockgrouting/20201118%20DIGGS%20Rock%20Grouting%20Workshop%204.pdf)
 
 ## Example Forms, Data and References
 
