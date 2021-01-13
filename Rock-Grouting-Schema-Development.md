@@ -15,7 +15,7 @@ Geo-Institute of ASCE, DIGGS Committee Chair
     * [Day 2 - Friday, Sep 11 2020](#day-2---friday-sep-11-2020)
     * [Day 3 - Wednesday, Oct 7 2020](#day-3---wednesday-oct-7-2020)
     * [Day 4 - Wednesday, Nov 18 2020](#day-4---wednesday-nov-18-2020)
-3. [Example Forms and Data](#example-forms-and-data)
+3. [Example Forms, Data and References](#example-forms-data-and-references)
 
 
 
@@ -62,6 +62,8 @@ Online workshop on the development of the rock grouting schema
 
 ## Example Forms, Data and References
 
+
+* [Rock Grouting Web App Demo](http://diggs-rockgrouting.geotechapp.com/) by Xin Peng (this [example file](https://storage.googleapis.com/diggs/rockgrouting/Rock%20Grouting%20DIGGS%20Example%20File%201.xml) is needed to test the app)
 * [Donald A. Bruce, Glossary of Grouting Terminology](https://storage.googleapis.com/diggs/rockgrouting/20201019%20glossaryofgroutingterminology.pdf)
 * [Grouting Log](https://storage.googleapis.com/diggs/rockgrouting/Grouting%20Log.pdf)
 * [AGS Draft Rock Grouting](https://storage.googleapis.com/diggs/rockgrouting/AGS%20Draft%20Rock%20Grouting%20-%20Construction%20Groups.pdf)
