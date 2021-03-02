@@ -5,3 +5,8 @@ We invite all interested individuals to offer suggestions on what pile propertie
 This page will present details on the methods and properties that have been identified and examples of implementation in the DIGGS schema.
 
 The effort to extend the schema is based on best practices, experience with various load test databases and input from deep foundation experts.
+
+
+***
+
+_(more updates coming very soon)_
