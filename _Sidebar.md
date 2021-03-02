@@ -6,3 +6,7 @@
 
 - [Rock Grouting](https://github.com/DIGGSml/diggs-schema/wiki/Rock-Grouting-Schema-Development)
 - [Deep Foundations](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations)
+
+### **How-To Resources**
+
+- [Presentations](https://github.com/DIGGSml/diggs-schema/wiki/Presentations)
