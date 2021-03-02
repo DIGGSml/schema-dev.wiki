@@ -1,8 +1,8 @@
-[**HOME**](https://github.com/DIGGSml/diggs-schema/wiki)
+### [HOME](https://github.com/DIGGSml/diggs-schema/wiki)
 
-[**NEWS**](https://github.com/DIGGSml/diggs-schema/wiki/News)
+### [NEWS](https://github.com/DIGGSml/diggs-schema/wiki/News)
 
-**Schema Development**
+### **Schema Development**
 
 - [Rock Grouting](https://github.com/DIGGSml/diggs-schema/wiki/Rock-Grouting-Schema-Development)
 - [Deep Foundations](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations)
