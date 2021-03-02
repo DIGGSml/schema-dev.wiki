@@ -11,8 +11,8 @@ Please see below for a brief outline. Should you have any ideas for topics to be
 2. XML basics - how information can be converted to structured data
 3. GML basics - the grammar that adds logic to a data structure
 4. Introduction to DIGGS
-  - nomenclature: elements, attributes, objects, properties, features, etc.
-  - how XML and GML define the schema
-  - what is the basic structure of the schema
+   - nomenclature: elements, attributes, objects, properties, features, etc.
+   - how XML and GML define the schema
+   - what is the basic structure of the schema
 5. How are projects structured in DIGGS
 
