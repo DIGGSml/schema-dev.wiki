@@ -1,4 +1,4 @@
-The following are presentations from the [rock grouting workshop](https://github.com/DIGGSml/diggs-schema/wiki/Rock-Grouting-Schema-Development) and an excellent starting point for anyone interested in getting started with DIGGS.
+The following are presentations from the [rock grouting workshop](https://github.com/DIGGSml/diggs-schema/wiki/Rock-Grouting-Schema-Development) and an excellent starting point for anyone interested in DIGGS.
 
 1. Introduction *by Allen Cadden* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20Rock%20Grouting%20Introduction.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20Rock%20Grouting%20Intro-AC.mp4))
 2. What is DIGGS? *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(1)%20What%20is%20DIGGS.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(1)%20Intro%20DP.mp4))
