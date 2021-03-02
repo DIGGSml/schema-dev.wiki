@@ -2,6 +2,7 @@ Welcome to the DIGGS schema development news and documentation. Use the sidebar 
 
 These pages tend to contain more technical details suited for experts and developers working to extend the schema and/or build tools around it. If you are interested in joining us, welcome! Should you have any questions, please post them [here](https://github.com/DIGGSml/diggs-schema/issues/new).
 
+<br>
 
 <p align="center">
   <img src="https://imgs.xkcd.com/comics/standards.png">
