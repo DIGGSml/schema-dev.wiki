@@ -1,0 +1,10 @@
+The following are presentations from the [rock grouting workshop](https://github.com/DIGGSml/diggs-schema/wiki/Rock-Grouting-Schema-Development) and an excellent starting point for anyone interested in getting started with DIGGS.
+
+1. Introduction *by Allen Cadden* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20Rock%20Grouting%20Introduction.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20Rock%20Grouting%20Intro-AC.mp4))
+2. What is DIGGS? *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(1)%20What%20is%20DIGGS.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(1)%20Intro%20DP.mp4))
+3. DIGGS 101 *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(2)%20101.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(2)%20101%20DP.mp4))
+4. Document information, Project, Sampling Feature *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(3)%20Document%20Information.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(3)%20Document-Project-SamplingFeatures%20DP.mp4))
+5. Sampling activity, Sample, Observation *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(4)%20Sampling.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(4)%20Samples%20DP.mp4))
+6. Measurement *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(5)%20Measurements.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(5)%20Measurements%20DP.mp4))
+7. Extending DIGGS for Rock Grouting *by Dan Ponti* ([slide deck](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(6)%20Rock%20Grouting.pdf), [video recording](https://storage.googleapis.com/diggs/rockgrouting/20200910%20DIGGS%20(6)%20Extending%20DIGGS%20for%20Rock%20Grouting%20DP.mp4))
+
