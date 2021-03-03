@@ -2,7 +2,7 @@ _Tuesday, March 2 2021_
 
 [Nick Machairas](https://nickmachairas.com/about) is developing a free 4-hour online asynchronous course on XML and DIGGS. The course will have no prerequisites and is aimed at beginners who are just getting started. The format will be short videos with examples, quizzes and practice questions. All lecture material will be combined and distributed in a digital book format. Based on interest and feedback, there might be a part 2 on more advanced concepts, building conversion tools, etc.
 
-Please see below for a brief outline. Should you have any ideas for topics to be included please reach out to ``nick@groundwork.ai``.
+Please see below for a brief outline. Please reach out to ``nick@groundwork.ai`` with ideas for topics that should be included or any other suggestions and comments.
 
 
 ## Outline
