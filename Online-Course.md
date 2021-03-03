@@ -27,5 +27,5 @@ See below for a brief outline. Please reach out to ``nick@groundwork.ai`` with i
 8. DIGGS and relational databases
    - DIGGS is not a database but it can be used as a template for designing your own database
    - how to import/export a DIGGS files to/from a relational database
-9. DIGGS as a project submittal
+9. DIGGS as a project submittal tool
    - streamlining project submittals: contractors submit a single file that DOTs can instantly validate
