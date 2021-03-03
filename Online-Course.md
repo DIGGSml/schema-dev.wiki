@@ -1,18 +1,29 @@
 _Tuesday, March 2 2021_
 
-[Nick Machairas](https://nickmachairas.com/about) is developing a free 4-hour online asynchronous course on XML and DIGGS. The course will have no prerequisites and is aimed at beginners who are just getting started. The format will be short videos with examples, quizzes and practice questions. Based on demand and feedback, there might be a part 2 on more advanced concepts.
+[Nick Machairas](https://nickmachairas.com/about) is developing a free 4-hour online asynchronous course on XML and DIGGS. The course will have no prerequisites and is aimed at beginners who are just getting started. The format will be short videos with examples, quizzes and practice questions. All lecture material will be combined and distributed in a digital book format. Based on interest and feedback, there might be a part 2 on more advanced concepts, building conversion tools, etc.
 
-Please see below for a brief outline. Should you have any ideas for topics to be included please reach out to ``nick@groundwork.ai``. Recording will start in late March and the goal is to release the course in May.
+Please see below for a brief outline. Should you have any ideas for topics to be included please reach out to ``nick@groundwork.ai``.
 
 
 ## Outline
 
-1. Introduction to data management concepts + technology setup
-2. XML basics - how information can be converted to structured data
-3. GML basics - the grammar that adds logic to a data structure
+1. Introduction to modern data management concepts + technology setup
+2. XML basics - how unstructured information can be converted to structured data
+3. GML basics - adding logic to a data structure
 4. Introduction to DIGGS
    - nomenclature: elements, attributes, objects, properties, features, etc.
    - how XML and GML define the schema
    - what is the basic structure of the schema
-5. How are projects structured in DIGGS
-
+5. How to structure projects in DIGGS
+   - best practices for different projects
+   - sampling features: activities vs. samples
+   - methods, specifications and features
+6. Extending the schema
+   - DIGGS can handle new properties and methods not defined in the current release
+7. Schema validation
+8. Converting to/from other data formats
+8. DIGGS and relational databases
+   - DIGGS is not a database but it can be used as a template for designing your own database
+   - how to import/export a DIGGS files to/from a relational database
+9. DIGGS as a project submittal
+   - streamlining project submittals: contractors submit a single file that DOTs can instantly validate
