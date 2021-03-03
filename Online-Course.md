@@ -14,10 +14,12 @@ See below for a brief outline. Please reach out to ``nick@groundwork.ai`` with i
    - nomenclature: elements, attributes, objects, properties, features, etc.
    - how XML and GML define the schema
    - what is the basic structure of the schema
+   - ...
 5. How to structure projects in DIGGS
    - best practices for different projects
    - sampling features: activities vs. samples
    - methods, specifications and features
+   - ...
 6. Extending the schema
    - DIGGS can handle new properties and methods not defined in the current release
 7. Schema validation
