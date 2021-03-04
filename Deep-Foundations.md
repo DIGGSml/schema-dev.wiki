@@ -22,7 +22,7 @@ Work is already underway for DIGGS 2.6 to accommodate rock grouting data. It is 
 
 # List of Properties
 
-The search for properties to be added to the DIGGS schema included publicly available load test databases, private load test databases, publications and input from industry experts, and is still ongoing. If you have identified any missing values from this list, please navigate [here](https://github.com/DIGGSml/diggs-schema/issues/new) and create a new ticket with your comments. A lot of the properties and many schematics are derived from the doctoral dissertation Machairas, N. (2020). "Assessment of Pile Design Methods Using Advanced Data Analytics".
+The search for properties to be added to the DIGGS schema included publicly available load test databases, private load test databases, publications and input from industry experts, and is still ongoing. If you have identified any missing values from this list, please navigate [here](https://github.com/DIGGSml/diggs-schema/issues/new) and create a new ticket with your comments. A lot of the properties and many schematics are derived from the doctoral dissertation, Machairas, N. (2020). "Assessment of Pile Design Methods Using Advanced Data Analytics".
 
 The list is long and the content is divided in subpages in order to make navigation easier. Use the sidebar on the right or the links below.
 
