@@ -16,7 +16,7 @@ The following schematic presents a simplified view of a pile. All spatial inform
 
 (not to be confused with schema types)
 
-The amount of information that must be captured to adequately represent a deep deep foundation element varies depending on the type. Below is a series of schematics presenting each type. This should help in identifying the required properties.
+The amount of information that must be captured to adequately represent a deep deep foundation element varies depending on the type. Below is a series of schematics presenting each type. This should help in identifying some of the required properties.
 
 <p align="center">
   <img src="https://storage.googleapis.com/diggs/deep-foundations/diggs_dfnd_hpile_20210304.png" alt="hpile" width="450px">
@@ -29,5 +29,31 @@ The amount of information that must be captured to adequately represent a deep d
 <p align="center">
   <img src="https://storage.googleapis.com/diggs/deep-foundations/diggs_dfnd_pipepile_20210304.png" alt="pipe pile" width="450px">
   <br>
-  <figcaption>Pipe Piles</figcaption>
+  <figcaption>Pipe Piles (Open and Closed Ended)</figcaption>
 </p>
+
+<br>
+
+<p align="center">
+  <img src="https://storage.googleapis.com/diggs/deep-foundations/diggs_dfnd_concretepile_20210304.png" alt="concrete pile" width="450px">
+  <br>
+  <figcaption>Concrete Piles (All Sections)</figcaption>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://storage.googleapis.com/diggs/deep-foundations/diggs_dfnd_timberpile_20210304.png" alt="timber pile" width="450px">
+  <br>
+  <figcaption>Timber Piles</figcaption>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://storage.googleapis.com/diggs/deep-foundations/diggs_dfnd_cippile_20210304.png" alt="CIP pile" width="450px">
+  <br>
+  <figcaption>Cast-in-Place Piles</figcaption>
+</p>
+
+
