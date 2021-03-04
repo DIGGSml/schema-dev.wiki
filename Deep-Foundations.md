@@ -7,6 +7,11 @@ This page will present details on the methods and properties that have been iden
 The effort to extend the schema is based on best practices, experience with various load test databases and input from deep foundation experts.
 
 
-***
+# Overview
 
-_(more updates coming very soon)_
+Work is already underway for DIGGS 2.6 to accommodate rock grouting data. It is possible that 2.6 will also handle deep foundation data. As a first step, an exhaustive search has been performed of the necessary properties that should be included in the schema. These are grouped in to three categories as shown below; physical properties, installation methods/data and testing methods/data.
+
+
+<p align="center">
+  <img src="https://storage.googleapis.com/diggs/deep-foundations/diggs_fnd_overview_20210304.png" alt="overview" width="500px">
+</p>
