@@ -1,1 +1,1 @@
-TBU
+NOTE: The effort is ongoing and this page will be updated frequently until the updated schema is released. Click [here](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations) to go back.
