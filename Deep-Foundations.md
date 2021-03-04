@@ -9,7 +9,7 @@ The effort to extend the schema is based on best practices, experience with vari
 
 # Overview
 
-Work is already underway for DIGGS 2.6 to accommodate rock grouting data. It is possible that 2.6 will also handle deep foundation data. As a first step, an exhaustive search has been performed for the necessary properties that should be included in the schema. These are grouped in to three categories as shown below; **physical properties**, **installation methods/data** and **testing methods/data**.
+Work is already underway for DIGGS 2.6 to accommodate rock grouting data. It is possible that 2.6 will also handle deep foundation data. As a first step, an exhaustive search has been performed for the necessary properties that should be included in the schema. These are grouped into four categories as shown below; **physical properties**, **installation methods/data**, **testing methods/data** and **capacities**.
 
 
 <p align="center">
@@ -17,3 +17,11 @@ Work is already underway for DIGGS 2.6 to accommodate rock grouting data. It is 
   <br>
   <figcaption>Rough schematic of planned schema expansion</figcaption>
 </p>
+
+
+
+# List of Properties
+
+The search for properties to be added to the DIGGS schema included publicly available load test databases, private load test databases, publications and input from industry experts, and is still ongoing. If you have identified missing values from this list, please navigate [here](https://github.com/DIGGSml/diggs-schema/issues/new) and create a new ticket with your comments.
+
+The list is long and the content is divided in subpages in order to make navigation easier. Use the sidebar on the right or the links below.
