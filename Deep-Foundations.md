@@ -25,3 +25,5 @@ Work is already underway for DIGGS 2.6 to accommodate rock grouting data. It is 
 The search for properties to be added to the DIGGS schema included publicly available load test databases, private load test databases, publications and input from industry experts, and is still ongoing. If you have identified missing values from this list, please navigate [here](https://github.com/DIGGSml/diggs-schema/issues/new) and create a new ticket with your comments.
 
 The list is long and the content is divided in subpages in order to make navigation easier. Use the sidebar on the right or the links below.
+
+1. **[Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)**
