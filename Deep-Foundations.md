@@ -14,4 +14,6 @@ Work is already underway for DIGGS 2.6 to accommodate rock grouting data. It is 
 
 <p align="center">
   <img src="https://storage.googleapis.com/diggs/deep-foundations/diggs_fnd_overview_20210304.png" alt="overview" width="500px">
+  <br>
+  <figcaption>Rough schematic of planned schema expansion</figcaption>
 </p>
