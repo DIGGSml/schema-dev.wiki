@@ -12,7 +12,7 @@ The following schematic presents a simplified view of a pile. All spatial inform
 
 <br>
 
-## Types of Deep Foundations
+# Types of Deep Foundations
 
 (not to be confused with schema types)
 
@@ -56,4 +56,9 @@ The amount of information that must be captured to adequately represent a deep d
   <figcaption>Cast-in-Place Piles</figcaption>
 </p>
 
+<br>
+
+# Translating Pile Properties to DIGGS Elements
+
+This section does not yet deal with the hierarchical structure of a complete pile record. Instead, we are focusing on identifying required pile properties that are presented as individual DIGGS elements along with their name, data type, required occurrence and description.
 
