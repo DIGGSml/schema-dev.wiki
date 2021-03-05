@@ -58,7 +58,7 @@ The amount of information that must be captured to adequately represent a deep d
 
 <br>
 
-# Translating Pile Properties to DIGGS Elements
+# Translating Pile Properties to DIGGS
 
-This section does not yet deal with the hierarchical structure of a complete pile record. Instead, we are focusing on identifying required pile properties that are presented as individual DIGGS elements along with their name, data type, required occurrence and description.
+Clearly each pile type has a different set of required and optional properties. Perhaps the best DIGGS implementation is to create an abstract deep foundation complex type that will define all common properties and then create new complex types for each pile type than will extend the abstract type.
 
