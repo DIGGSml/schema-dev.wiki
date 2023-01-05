@@ -8,4 +8,4 @@ These pages tend to contain more technical details suited for experts and develo
 <p align="center">
   <img src="https://imgs.xkcd.com/comics/standards.png">
 </p>
--->
+--->
