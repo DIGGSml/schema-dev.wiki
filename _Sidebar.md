@@ -8,7 +8,7 @@
 - [Deep Foundations](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations)
    - Property Definitions
      - Pile Objects
-      - [Pile Elements](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundation-Element-Definitions#pile-elements)
+      - [Inherited Properties](https://github.com/DIGGSml/schema-dev/wiki/Inherited-Properties)
    - [Development Plan](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Development-Plan)
    - [Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)
    - [Examples and Sample Data](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Examples-and-Sample-Data)
