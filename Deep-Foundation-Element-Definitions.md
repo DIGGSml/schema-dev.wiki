@@ -1,5 +1,8 @@
 # Pile Elements
 
+Discussions for all piling elements are listed [here](https://github.com/DIGGSml/schema-dev/issues?q=is%3Aissue+is%3Aopen+label%3A%22piling+schema%22).
+
+
 | DIGGS Attribute | AGS Attribute          | Type    | Additional requirements                                    | Required? | Description / usage                                                                                                                                                                                              | Example                                           |
 |-----------------|------------------------|---------|------------------------------------------------------------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|
 |                 | elementID              | string  | identifier                                                 | Required  | Pile/wall element reference. Must be unique within a file. May be referenced by other objects, e.g. agspileTest.                                                                                                 | B1-P001                                           |
