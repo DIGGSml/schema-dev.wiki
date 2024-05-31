@@ -1,4 +1,4 @@
-# Pile Elements
+All Pile objects inherit from diggs:AbstractInstallation and therefore contain the following properties
 
 Discussions for all piling elements are listed [here](https://github.com/DIGGSml/schema-dev/issues?q=is%3Aissue+is%3Aopen+label%3A%22piling+schema%22).
 
