@@ -48,11 +48,11 @@
 | finalTipElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                       	|            	| 0..1        	|   	|
 ### IntervalDataPropertyType
 #### Contains one IntervalData object:
-| Property or Attribute Name<br/>Type                                                                                                                                   	| Definition 	| Cardinality 	|   	|
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------	|-------------	|---	|
-| @gml:id<br/>[ID](https://www.w3.org/TR/xmlschema-2/#ID)                                                                                                               	|            	| 0..1        	|   	|
-| intervalLocation<br/>[LinearExtentPropertyType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_LinearExtentPropertyType.html#LinearExtentPropertyType) 	|            	| 1           	|   	|
-| widthAtTop<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                        	|            	| 1           	|   	|
-| widthAtBottom<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                     	|            	| 1           	|   	|
-| pileMaterial<br/>[gml:CodeType]([gml:CodeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType))                      	|            	| 0..1        	|   	|
-| pileShape<br/>[gml:CodeType]([gml:CodeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType))                         	|            	| 0..1        	|   	|
+|                                                                  Property or Attribute Name<br/>Type                                                                  	| Definition 	| Cardinality 	|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|
+|                                                        @gml:id<br/>[ID](https://www.w3.org/TR/xmlschema-2/#ID)                                                        	|            	| 0..1        	|
+| intervalLocation<br/>[LinearExtentPropertyType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_LinearExtentPropertyType.html#LinearExtentPropertyType) 	|            	| 1           	|
+|             widthAtTop<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 1           	|
+|           widthAtBottom<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)           	|            	| 1           	|
+|            pileMaterial<br/>[gml:CodeType]([gml:CodeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType))           	|            	| 0..1        	|
+|             pileShape<br/>[gml:CodeType]([gml:CodeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType))             	|            	| 0..1        	|  	|
