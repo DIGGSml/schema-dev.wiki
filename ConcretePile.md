@@ -11,16 +11,15 @@
 
 ### PileShapeEnumExtType
 #### This type is an enumerated list of terms with the following values:
-|      Value      	|
-|:---------------:	|
-| circular closed 	|
-|  circular open  	|
-|    hexagonal    	|
-|    octagonal    	|
-|  square hollow  	|
-|   square solid  	|
-|   Other: .{2,}  	| 
-
+|      Value      	| Definition 	|
+|:---------------:	|------------	|
+| circular closed 	|            	|
+|  circular open  	|            	|
+|    hexagonal    	|            	|
+|    octagonal    	|            	|
+|  square hollow  	|            	|
+|   square solid  	|            	|
+|   Other: .{2,}  	|            	|
 ### SpliceArrayPropertyType
 #### Contains one or more Splice objects with the following properties:
 
