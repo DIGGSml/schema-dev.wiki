@@ -30,22 +30,22 @@
 ### The following properties are shared by all pile objects, regardless of construction type:
 |                                                                     Property or Attribute Name Type                                                                     	| Definition 	| Cardinality 	|   	|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|---	|
-|                  whenInstalled [TimeIntervalType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_TimeIntervalType.html#TimeIntervalType)                 	|            	| 0..1        	|   	|
-|          groundSurfaceElevation [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)         	|            	| 1           	|   	|
-|             cutoffElevation [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)             	|            	| 1           	|   	|
-|             jettingElevation [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
-|             totalPileLength [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)             	|            	| 0..1        	|   	|
-| weightPerLength [eml:ForcePerLengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForcePerLengthMeasureExt.html#ForcePerLengthMeasureExt) 	|            	| 0..1        	|   	|
-|            tipDeviationNorth [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
-|             tipDeviationEast [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
-|         lengthAboveGroundSurface [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)        	|            	| 0..1        	|   	|
-|         lengthBelowGroundSurface [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)        	|            	| 0..1        	|   	|
-|            lengthNonFriction [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
-|                                                    intervalData [IntervalDataPropertyType](#IntervalDataPropertyType)                                                   	|            	| 1..*        	|   	|
-|                                                   productionPile [boolean](https://www.w3.org/TR/xmlschema-2/#boolean)                                                  	|            	| 0..1        	|   	|
-|                                                      testPile [boolean](https://www.w3.org/TR/xmlschema-2/#boolean)                                                     	|            	| 0..1        	|   	|
-|               nominalCapacity [eml:ForceMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForceMeasureExt.html#ForceMeasureExt)              	|            	| 0..1        	|   	|
-|            finalTipElevation [eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
+|                  whenInstalled<br/>[TimeIntervalType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_TimeIntervalType.html#TimeIntervalType)                 	|            	| 0..1        	|   	|
+|          groundSurfaceElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)         	|            	| 1           	|   	|
+|             cutoffElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)             	|            	| 1           	|   	|
+|             jettingElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
+|             totalPileLength<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)             	|            	| 0..1        	|   	|
+| weightPerLength<br/>[eml:ForcePerLengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForcePerLengthMeasureExt.html#ForcePerLengthMeasureExt) 	|            	| 0..1        	|   	|
+|            tipDeviationNorth<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
+|             tipDeviationEast<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
+|         lengthAboveGroundSurface<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)        	|            	| 0..1        	|   	|
+|         lengthBelowGroundSurface<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)        	|            	| 0..1        	|   	|
+|            lengthNonFriction<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
+|                                                    intervalData<br/>[IntervalDataPropertyType](#IntervalDataPropertyType)                                                   	|            	| 1..*        	|   	|
+|                                                   productionPile<br/>[boolean](https://www.w3.org/TR/xmlschema-2/#boolean)                                                  	|            	| 0..1        	|   	|
+|                                                      testPile<br/>[boolean](https://www.w3.org/TR/xmlschema-2/#boolean)                                                     	|            	| 0..1        	|   	|
+|               nominalCapacity<br/>[eml:ForceMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForceMeasureExt.html#ForceMeasureExt)              	|            	| 0..1        	|   	|
+|            finalTipElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)            	|            	| 0..1        	|   	|
 ### IntervalDataPropertyType
 #### Contains one IntervalData object:
 |                                                                  Property or Attribute Name<br/>Type                                                                  	| Definition 	| Cardinality 	|
