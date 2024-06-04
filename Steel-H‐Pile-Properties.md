@@ -1,1 +1,7 @@
-ojoijoij
+###In addition to the inherited properties, the SteelHPile object contains the following additional properties:
+|                                                         Property or Attribute Name<br/>Type                                                         	| Definition 	| Cardinality 	|   	|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|---	|
+|   flangeLength<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)  	|            	| 0..1        	|   	|
+| flangeThickness<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt) 	|            	| 0..1        	|   	|
+|   webThickness<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)  	|            	| 0..1        	|   	|
+|                                            splice<br/>[SpliceArrayPropertyType](#SpliceArrayPropertyType)                                           	|            	| 0..1        	|   	|
