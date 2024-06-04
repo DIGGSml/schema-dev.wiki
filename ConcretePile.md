@@ -7,7 +7,20 @@
 |     sideLength<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)    	|            	| 0..1        	|
 |   soilPlugDepth<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)   	|            	| 0..1        	|
 | soilPlugElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt) 	|            	| 0..1        	|
-|                                            splices<br/>[SpliceArrayPropertyType](#SpliceArrayPropertyType)                                            	|            	| 0..1        	|  
+|                                            splices<br/>[SpliceArrayPropertyType](#SpliceArrayPropertyType)                                            	|            	| 0..1        	| 
+
+### PileShapeEnumExtType
+#### This type is an enumerated list of terms with the following values:
+|      Value      	|
+|:---------------:	|
+| circular closed 	|
+|  circular open  	|
+|    hexagonal    	|
+|    octagonal    	|
+|  square hollow  	|
+|   square solid  	|
+|   Other: .{2,}  	| 
+
 ### SpliceArrayPropertyType
 #### Contains one or more Splice objects with the following properties:
 
