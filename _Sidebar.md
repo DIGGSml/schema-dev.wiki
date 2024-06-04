@@ -8,7 +8,7 @@
 - [Deep Foundations](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations)
    - Pile Objects
       - [Properties Common To All Pile Objects](https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects)
-      - [Steel H-Pile Properties](https://github.com/DIGGSml/schema-dev/wiki/SteelHPile-Properties)
+      - [SteelHPile Properties](https://github.com/DIGGSml/schema-dev/wiki/SteelHPile-Properties)
    - [Development Plan](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Development-Plan)
    - [Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)
    - [Examples and Sample Data](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Examples-and-Sample-Data)
