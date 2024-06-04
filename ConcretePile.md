@@ -7,4 +7,11 @@
 |     sideLength<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)    	|            	| 0..1        	|
 |   soilPlugDepth<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)   	|            	| 0..1        	|
 | soilPlugElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt) 	|            	| 0..1        	|
-|                                            splices<br/>[SpliceArrayPropertyType](#SpliceArrayPropertyType)                                            	|            	| 0..1        	|   	|
+|                                            splices<br/>[SpliceArrayPropertyType](#SpliceArrayPropertyType)                                            	|            	| 0..1        	|  
+
+|                                                                   Property or Attribute Name<br/>Type                                                                  	| Definition 	| Cardinality 	|   	|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|---	|
+|                                                         @gml:id<br/>[ID](https://www.w3.org/TR/xmlschema-2/#ID)                                                        	|            	| 0..1        	|   	|
+|                                         spliceNumber<br/>[positiveInteger](https://www.w3.org/TR/xmlschema-2/#positiveInteger)                                         	|            	| 0..1        	|   	|
+|             spliceType<br/>[gml:CodeType]([gml:CodeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType))             	|            	| 0..1        	|   	|
+| spliceLocation<br/>[PointLocationPropertyType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_PointLocationPropertyType.html#PointLocationPropertyType) 	|            	| 1           	|   	| 	
