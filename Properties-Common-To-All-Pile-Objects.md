@@ -42,15 +42,8 @@
 | lengthBelowGroundSurface<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                	|            	| 0..1        	|   	|
 | lengthNonFriction<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                       	|            	| 0..1        	|   	|
 | intervalData<br/>[IntervalDataPropertyType](#IntervalDataPropertyType)                                                                                                      	|            	| 1..*        	|   	|
-
-
-
-
-
-
-
-
-
-
-
+| productionPile<br/>[boolean](https://www.w3.org/TR/xmlschema-2/#boolean)                                                                                                    	|            	| 0..1        	|   	|
+| testPile<br/>[boolean](https://www.w3.org/TR/xmlschema-2/#boolean)                                                                                                          	|            	| 0..1        	|   	|
+| nominalCapacity<br/>[eml:ForceMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForceMeasureExt.html#ForceMeasureExt)                            	|            	| 0..1        	|   	|
+| finalTipElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                       	|            	| 0..1        	|   	|
 ### IntervalDataPropertyType
