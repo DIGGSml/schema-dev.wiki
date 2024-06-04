@@ -28,3 +28,29 @@
 |                               samplingFeatureRef<br/>[FeatureReferenceType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_FeatureReferenceType.html#FeatureReferenceType)                              	| A reference to a sampling feature from which data are obtained or in which an activity occurs.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                	| 1           	|   	|
 |            installationConstructionEvent<br/>[InstallationEventPropertyType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_InstallationEventPropertyType.html#InstallationEventPropertyType)           	| A reference to an InstallationEvent object that holds information on the occurrence and activities involved during construction of the installation within the sampling feature.                                                                                                                                                                                                                                                                                                                                                                                              	| 0..*        	|   	|
 ### The following properties are shared by all pile objects, regardless of construction type:
+| Property Name<br/>Type                                                                                                                                                      	| Definition 	| Cardinality 	|   	|
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------	|-------------	|---	|
+| whenInstalled<br/>[TimeIntervalType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_TimeIntervalType.html#TimeIntervalType)                                  	|            	| 0..1        	|   	|
+| groundSurfaceElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                  	|            	| 1           	|   	|
+| cutoffElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                         	|            	| 1           	|   	|
+| jettingElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                        	|            	| 0..1        	|   	|
+| totalPileLength<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                         	|            	| 0..1        	|   	|
+| weightPerLength<br/>[eml:ForcePerLengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForcePerLengthMeasureExt.html#ForcePerLengthMeasureExt) 	|            	| 0..1        	|   	|
+| tipDeviationNorth<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                       	|            	| 0..1        	|   	|
+| tipDeviationEast<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                        	|            	| 0..1        	|   	|
+| lengthAboveGroundSurface<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                	|            	| 0..1        	|   	|
+| lengthBelowGroundSurface<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                	|            	| 0..1        	|   	|
+| lengthNonFriction<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                       	|            	| 0..1        	|   	|
+| intervalData<br/>[IntervalDataPropertyType](#IntervalDataPropertyType)                                                                                                      	|            	| 1..*        	|   	|
+
+
+
+
+
+
+
+
+
+
+
+### IntervalDataPropertyType
