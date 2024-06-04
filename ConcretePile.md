@@ -19,7 +19,7 @@
 |    octagonal    	|            	|
 |  square hollow  	|            	|
 |   square solid  	|            	|
-|   Other: .{2,}  	|            	|
+|   Other: .{2,}  	|A value other than those in the list above can be entered by prefacing the value with "Other: "|
 ### SpliceArrayPropertyType
 #### Contains one or more Splice objects with the following properties:
 
