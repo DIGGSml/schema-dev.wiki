@@ -8,6 +8,8 @@
 |   soilPlugDepth<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)   	|            	| 0..1        	|
 | soilPlugElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt) 	|            	| 0..1        	|
 |                                            splices<br/>[SpliceArrayPropertyType](#SpliceArrayPropertyType)                                            	|            	| 0..1        	|  
+### SpliceArrayPropertyType
+#### Contains one or more Splice objects with the following properties:
 
 |                                                                   Property or Attribute Name<br/>Type                                                                  	| Definition 	| Cardinality 	|   	|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|---	|
