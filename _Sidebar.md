@@ -7,7 +7,7 @@
 - [Rock Grouting](https://github.com/DIGGSml/diggs-schema/wiki/Rock-Grouting-Schema-Development)
 - [Deep Foundations](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations)
    - Pile Objects
-      - [Inherited Properties](https://github.com/DIGGSml/schema-dev/wiki/Inherited-Properties)
+      - [Properties Common To All Pile Objects](https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects)
    - [Development Plan](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Development-Plan)
    - [Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)
    - [Examples and Sample Data](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Examples-and-Sample-Data)
