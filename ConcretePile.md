@@ -12,7 +12,7 @@
 ### PileShapeEnumExtType
 #### This type is an enumerated list of terms with the following values:
 |      Value      	| Definition 	|
-|:---------------:	|------------	|
+|:---------------:	|:---------------:|
 | circular closed 	|            	|
 |  circular open  	|            	|
 |    hexagonal    	|            	|
