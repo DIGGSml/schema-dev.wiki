@@ -1,3 +1,4 @@
+### In addition to the inherited properties, the **SteelPipePile** object contains the following additional properties:
 
 |                                                          Property or Attribute Name<br/>Type                                                          	| Definition 	| Cardinality 	|   	|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|---	|
