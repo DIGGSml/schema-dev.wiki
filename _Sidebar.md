@@ -8,15 +8,16 @@
 - [Deep Foundation Extensions](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations)
    - Pile Objects and Their Properties
       - [Properties Common To All Pile Objects](https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects)
-      - [SteelHPile](https://github.com/DIGGSml/schema-dev/wiki/SteelHPile-Properties)
-      - [SteelPipePile](https://github.com/DIGGSml/schema-dev/wiki/SteelPipePile-Properties)
-      - [ConcretePile](https://github.com/DIGGSml/schema-dev/wiki/ConcretePile-Properties)
-      - [TimberPile](https://github.com/DIGGSml/schema-dev/wiki/TimberPile-Properties)
+      - [SteelHPile](https://github.com/DIGGSml/schema-dev/wiki/SteelHPile)
+      - [SteelPipePile](https://github.com/DIGGSml/schema-dev/wiki/SteelPipePile)
+      - [ConcretePile](https://github.com/DIGGSml/schema-dev/wiki/ConcretePile)
+      - [TimberPile](https://github.com/DIGGSml/schema-dev/wiki/TimberPile)
       - CompositePile (not yet implemented)
       - CastInPlaecePile (not yet implemented)
    - Pile Driving Equipment Objects
       - [Properties Common To All Pile Driving Equipment Objects](https://github.com/DIGGSml/schema-dev/wiki/Properties-common-to-all-Pile-Driving-Equipment-Objects)
       - [PileDriveHammer](https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer)
+      - [PileCap](https://github.com/DIGGSml/schema-dev/wiki/PileCap)
    - Driven Pile Installation Objects
    - [Development Plan](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Development-Plan)
    - [Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)
