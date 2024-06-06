@@ -19,7 +19,7 @@
       - [PileDriveHammer](https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer)
       - [PileCap](https://github.com/DIGGSml/schema-dev/wiki/PileCap)
    - Pile Driving Activity Objects
-      - [PileDrivingActivity(https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity)
+      - [PileDrivingActivity](https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity)
    - [Development Plan](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Development-Plan)
    - [Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)
    - [Examples and Sample Data](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Examples-and-Sample-Data)
