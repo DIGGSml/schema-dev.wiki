@@ -16,7 +16,6 @@
       - CastInPlaecePile (not yet implemented)
    - Pile Driving Equipment Objects
       - [Properties Common To All Pile Driving Equipment Objects](https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects)
-
    - [Development Plan](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Development-Plan)
    - [Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)
    - [Examples and Sample Data](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Examples-and-Sample-Data)
