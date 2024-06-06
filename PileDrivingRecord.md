@@ -17,6 +17,8 @@
 |                                              hammerEndSetting<br/>[double](https://www.w3.org/TR/xmlschema-2/#double)                                              	|                                                                                                                                                                            	| 0..1        	|
 |     pressureAtHammer<br/>[eml:PressureMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_PressureMeasureExt.html#PressureMeasureExt)     	|                                                                                                                                                                            	| 0..1        	|
 |                                              lastBlowsData<br/>[LastBlowsDataPropertyType](#LastBlowsDataPropertyType)                                             	|                                                                                                                                                                            	| 0..*        	|
+### PileDrivingRecordResultsPropertyType
+#### Contains one PileDrivingRecordResultSet object with the following properties:
 
 |                                                                Property Name<br/>Type                                                               	| Definition                                                                         	| Cardinality 	|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------:	|------------------------------------------------------------------------------------	|-------------	|
