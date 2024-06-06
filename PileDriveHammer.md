@@ -15,3 +15,9 @@
 |                           blowsPerMinuteMax<br/>[positiveInteger](https://www.w3.org/TR/xmlschema-2/#positiveInteger)                           	|            	| 0..1        	|
 ### StrikerPlatePropertyType
 #### Contains one StrikerPlate object with the following properties:
+|                                                   Property or Attribute Name&lt;br/&gt;Type                                                   	| Definition 	| Cardinality 	|
+|:---------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|
+|                                            @gml:id<br/>[ID](https://www.w3.org/TR/xmlschema-2/#ID)                                            	|            	| 0..1        	|
+|    weight<br/>[eml:ForceMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForceMeasureExt.html#ForceMeasureExt)    	|            	| 0..1        	|
+|  diameter<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt) 	|            	| 0..1        	|
+| thickness<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt) 	|            	| 0..1        	|
