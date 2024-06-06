@@ -13,3 +13,5 @@
 |                                                  strikerPlate<br/>[StrikerPlatePropertyType]()                                                  	|            	| 0..1        	|
 |                           blowsPerMinuteMin<br/>[positiveInteger](https://www.w3.org/TR/xmlschema-2/#positiveInteger)                           	|            	| 0..1        	|
 |                           blowsPerMinuteMax<br/>[positiveInteger](https://www.w3.org/TR/xmlschema-2/#positiveInteger)                           	|            	| 0..1        	|
+### StrikerPlatePropertyType
+#### Contains one StrikerPlate object with the following properties:
