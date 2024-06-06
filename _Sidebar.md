@@ -20,6 +20,9 @@
       - [PileCap](https://github.com/DIGGSml/schema-dev/wiki/PileCap)
    - Pile Driving Activity Objects
       - [PileDrivingActivity](https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity)
+          - [PileDrivingRecord](https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord)
+          - PDARecord (not yet implemented)
+          - VibrationRecord (not yet implemented)
    - [Development Plan](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Development-Plan)
    - [Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)
    - [Examples and Sample Data](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Examples-and-Sample-Data)
