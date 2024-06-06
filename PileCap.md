@@ -1,3 +1,4 @@
+### In addition to the inherited properties, the **PileCap** object contains the following additional properties:
 |                                                      Property or Attribute Name<br/>Type                                                      	| Definition 	| Cardinality 	|
 |:---------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|
 |    weight<br/>[eml:ForceMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForceMeasureExt.html#ForceMeasureExt)    	|            	| 0..1        	|
