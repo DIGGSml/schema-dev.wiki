@@ -10,7 +10,7 @@
 |  hammerWeight<br/>[eml:ForceMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForceMeasureExt.html#ForceMeasureExt)  	|            	| 0..1        	|
 |   anvilWeight<br/>[eml:ForceMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_ForceMeasureExt.html#ForceMeasureExt)  	|            	| 0..1        	|
 |     pistonArea<br/>[eml:AreaMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_AreaMeasureExt.html#AreaMeasureExt)    	|            	| 0..1        	|
-|                                                  strikerPlate<br/>[StrikerPlatePropertyType]()                                                  	|            	| 0..1        	|
+|                                                  strikerPlate<br/>[StrikerPlatePropertyType](#StrikerPlatePropertyType)                                                  	|            	| 0..1        	|
 |                           blowsPerMinuteMin<br/>[positiveInteger](https://www.w3.org/TR/xmlschema-2/#positiveInteger)                           	|            	| 0..1        	|
 |                           blowsPerMinuteMax<br/>[positiveInteger](https://www.w3.org/TR/xmlschema-2/#positiveInteger)                           	|            	| 0..1        	|
 ### StrikerPlatePropertyType
