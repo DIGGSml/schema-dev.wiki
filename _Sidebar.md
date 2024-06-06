@@ -18,7 +18,8 @@
       - [Properties Common To All Pile Driving Equipment Objects](https://github.com/DIGGSml/schema-dev/wiki/Properties-common-to-all-Pile-Driving-Equipment-Objects)
       - [PileDriveHammer](https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer)
       - [PileCap](https://github.com/DIGGSml/schema-dev/wiki/PileCap)
-   - Driven Pile Installation Objects
+   - Pile Driving Activity Objects
+      - [PileDrivingActivity(https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity)
    - [Development Plan](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Development-Plan)
    - [Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)
    - [Examples and Sample Data](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Examples-and-Sample-Data)
