@@ -11,6 +11,7 @@
       - [SteelHPile](https://github.com/DIGGSml/schema-dev/wiki/SteelHPile-Properties)
       - [SteelPipePile](https://github.com/DIGGSml/schema-dev/wiki/SteelPipePile-Properties)
       - [ConcretePile](https://github.com/DIGGSml/schema-dev/wiki/ConcretePile-Properties)
+      - [TimberPile](https://github.com/DIGGSml/schema-dev/wiki/TimberPile-Properties)
    - [Development Plan](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Development-Plan)
    - [Physical Properties](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations:-Physical-Properties)
    - [Examples and Sample Data](https://github.com/DIGGSml/schema-dev/wiki/Deep-Foundations:-Examples-and-Sample-Data)
