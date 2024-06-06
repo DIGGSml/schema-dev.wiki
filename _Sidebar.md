@@ -13,7 +13,7 @@
       - [ConcretePile](https://github.com/DIGGSml/schema-dev/wiki/ConcretePile)
       - [TimberPile](https://github.com/DIGGSml/schema-dev/wiki/TimberPile)
       - CompositePile (not yet implemented)
-      - CastInPlaecePile (not yet implemented)
+      - CastInPlacePile (not yet implemented)
    - Pile Driving Equipment Objects
       - [Properties Common To All Pile Driving Equipment Objects](https://github.com/DIGGSml/schema-dev/wiki/Properties-common-to-all-Pile-Driving-Equipment-Objects)
       - [PileDriveHammer](https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer)
