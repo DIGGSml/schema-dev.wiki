@@ -1,11 +1,26 @@
 ### In addition to the inherited properties, the **SteelHPile** object contains the following additional properties:
-
-<a href="https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects">
-<img src="https://github.com/DIGGSml/schema-dev/assets/15345135/2d5a0dd7-85b3-4771-9579-5780987ea208" alt="lucid_steelhpile_r1" height="650">
-</a>
-
-
-***
+```mermaid classDiagram
+      Animal <|-- Duck
+      Animal <|-- Fish
+      Animal <|-- Zebra
+      Animal : +int age
+      Animal : +String gender
+      Animal: +isMammal()
+      Animal: +mate()
+      class Duck{
+          +String beakColor
+          +swim()
+          +quack()
+      }
+      class Fish{
+          -int sizeInFeet
+          -canEat()
+      }
+      class Zebra{
+          +bool is_wild
+          +run()
+      }
+```
 
 
 |                                                         Property or Attribute Name<br/>Type                                                         	| Definition 	| Cardinality 	| 
