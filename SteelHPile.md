@@ -1,27 +1,32 @@
 ### In addition to the inherited properties, the **SteelHPile** object contains the following additional properties:
 ```mermaid 
 classDiagram
-      Animal <|-- Duck
-      Animal <|-- Fish
-      Animal <|-- Zebra
-      Animal : +int age
-      Animal : +String gender
-      Animal: +isMammal()
-      Animal: +mate()
-      class Duck{
-          +String beakColor
-          +swim()
-          +quack()
-      }
-      class Fish{
-          -int sizeInFeet
-          -canEat()
-      }
-      class Zebra{
-          +bool is_wild
-          +run()
-      }
-```
+     c;ass AbstractLinearInstallation{
++ gml:id:ID [1]
++ gml:description:StringOrRefType [0..1]
++ gml:identifier:CodeWithAuthorityType [0..1]
++ gml:name:Codetype [1..*]
++ internalIdentifier:CodeWithAuthorityType [0..1]
++ status:CodeType [0..1]
++ implementationStatus:CodeType [0..1]
++ associatedFile:AssociatedFile [0..*]
++ role:Role [0..*]
++ remark:Remark [0..*]
++ investigationTarget:InvestigationTargetEnumExtType [1..*]
++ projectRef:FeatureReferenceType [1]
++ originalProjectRef:FeatureReferenceType [0..1]
++ associatedProjectRef:FeatureReferenceType [0..*]
++ programRef:FeatureReferenceType [0..1]
++ environment:Environment [0..*]
++ otherSamplingFeatureProperty:Parameter [0..*]
++ locality:Locality [0..1]
++ referencePoint:PointLocation [1]
++ localCoordinates:LocalCoordinate [0..1]
++ centerline:LinearExtent [1..*]
++ linearReferencing:LinearSpatialReferenceSystem  [1..*]
++ plunge:PlaneAngleMeasure [0..1]
++ bearing:BearingType [0..1]
+}```
 
 
 |                                                         Property or Attribute Name<br/>Type                                                         	| Definition 	| Cardinality 	| 
