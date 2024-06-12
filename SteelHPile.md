@@ -1,4 +1,4 @@
-### In addition to the inherited properties, the **SteelHPile** object contains the following additional properties:
+### **SteelHPile** inherits from AbstractPile, which in turn inherits from AbstractInstallation as follows:
 ```mermaid 
 classDiagram
 AbstractLinearInstallation <|-- AbstractPile
@@ -56,7 +56,7 @@ class SteelHPile{
 + spliceLocation:PointLocation [0..*]
 }
 ```
-
+### Properties specific to SteelHPile:
 
 |                                                         Property or Attribute Name<br/>Type                                                         	| Definition 	| Cardinality 	| 
 |:---------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|
