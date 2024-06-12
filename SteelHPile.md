@@ -1,5 +1,6 @@
 ### **SteelHPile** inherits from AbstractPile, which in turn inherits from AbstractInstallation as follows:
 ```mermaid 
+direction LR
 classDiagram
 AbstractLinearInstallation <|-- AbstractPile
 AbstractPile <|-- SteelHPile
