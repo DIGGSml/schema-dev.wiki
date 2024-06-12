@@ -1,7 +1,7 @@
 ### In addition to the inherited properties, the **SteelHPile** object contains the following additional properties:
 ```mermaid 
 classDiagram
-     c;ass AbstractLinearInstallation{
+     class AbstractLinearInstallation{
 + gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
 + gml:identifier:CodeWithAuthorityType [0..1]
@@ -26,7 +26,8 @@ classDiagram
 + linearReferencing:LinearSpatialReferenceSystem  [1..*]
 + plunge:PlaneAngleMeasure [0..1]
 + bearing:BearingType [0..1]
-}```
+}
+```
 
 
 |                                                         Property or Attribute Name<br/>Type                                                         	| Definition 	| Cardinality 	| 
