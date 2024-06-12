@@ -1,6 +1,7 @@
 ### In addition to the inherited properties, the **SteelHPile** object contains the following additional properties:
 ```mermaid 
-classDiagram
+classDiagram LR
+AbstractLinearInstallation <|-- AbstractPile
 class AbstractLinearInstallation{
 + gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
