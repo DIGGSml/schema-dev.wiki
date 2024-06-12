@@ -2,6 +2,7 @@
 ```mermaid 
 classDiagram
 AbstractLinearInstallation <|-- AbstractPile
+AbstractPile <|-- SteelHPile
 class AbstractLinearInstallation{
 + gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
@@ -47,6 +48,12 @@ class AbstractPile{
 + testPile:boolean [0..1]
 + nominalCapacity:ForceMeasure [0..1]
 + finalTipElevation:LengthMeasure [0..1]
+}
+class SteelHPile{
++ flangeLength:LengthMeasure [0..1]
++ flangeThickness:LengthMeasure [0..1]
++ webThickness:LengthMeasure [0..1]
++ spliceLocation:PointLocation [0..*]
 }
 ```
 
