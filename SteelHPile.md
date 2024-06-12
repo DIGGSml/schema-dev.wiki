@@ -29,6 +29,24 @@ class AbstractLinearInstallation{
 + samplingFeatureRef:FeatureReferenceType [1]
 + installationConstructionEvent:InstallationEvent [0..*]
 }
+class AbstractPile{
++ whenInstalled:TimeInterval [0..1]
++ groundSurfaceElevation:PointLocation [1]
++ cutoffElevation:PointLocation [1]
++ jettingElevation:PointLocation [0..1]
++ totalPileLength:LengthMeasure [0..1]
++ tipDeviationNorth:LengthMeasure [0..1]
++ tipDeviationEast:LengthMeasure [0..1]
++ weightPerLength:ForcePerLength [0..1]
++ lengthAboveGS:LengthMeasure [0..1]
++ lengthBelowGS:LengthMeasure [0..1]
++ lengthNonFriction:LengthMeasure [0..1]
++ intervalData:IntervalData [1..*]
++ productionPile:boolean [0..1]
++ testPile:boolean [0..1]
++ nominalCapacity:ForceMeasure [0..1]
++ finalTipElevation:LengthMeasure [0..1]
+}
 ```
 
 
