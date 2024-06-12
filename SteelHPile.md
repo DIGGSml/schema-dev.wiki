@@ -53,7 +53,7 @@ class SteelHPile{
 + flangeLength:LengthMeasure [0..1]
 + flangeThickness:LengthMeasure [0..1]
 + webThickness:LengthMeasure [0..1]
-+ splices:PointLocation [0..*]
++ splices:Splice [0..*]
 }
 ```
 ### Properties specific to SteelHPile:
