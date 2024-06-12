@@ -1,5 +1,6 @@
 ### In addition to the inherited properties, the **SteelHPile** object contains the following additional properties:
-```mermaid classDiagram
+```mermaid 
+classDiagram
       Animal <|-- Duck
       Animal <|-- Fish
       Animal <|-- Zebra
