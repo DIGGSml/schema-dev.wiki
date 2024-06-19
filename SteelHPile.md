@@ -32,7 +32,7 @@ class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev
 + samplingFeatureRef:FeatureReferenceType [1]
 + installationConstructionEvent:InstallationEvent [0..*]
 }
-class AbstractPile{
+class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects#AbstractPile'>AbstractPile</a>"]{
 + whenInstalled:TimeInterval [0..1]
 + groundSurfaceElevation:PointLocation [1]
 + cutoffElevation:PointLocation [1]
