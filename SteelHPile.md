@@ -1,5 +1,5 @@
-### UML Diagram showing SteelHPile object and its ancestors
-(Click on links to view details of properties)
+### The SteelHPile object is a concrete representation of a steel H-pile, and inherits properties from AbstractInstallation and AbstractPile
+(Click on links in the diagram to view details of the properties)
 ```mermaid 
 classDiagram
 direction LR
