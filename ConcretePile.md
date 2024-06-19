@@ -5,6 +5,9 @@ classDiagram
 direction LR
 AbstractLinearInstallation <|-- AbstractPile
 AbstractPile <|-- ConcretePile
+ConcretePile -- PileShapeEnumExtType
+PileShapeEnumExtType -- PileShapeEnumType
+PileShapeEnumExtType -- OtherNameType
 class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
 <<abstract>>
 + gml:id:ID [1]
@@ -61,6 +64,9 @@ class ConcretePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Concrete
 + soilPlugDepth:LengthMeasure [0..1]
 + soilPlugElevation:LengthMeasure [0..1]
 + splices:Splice [0..*]}
+
+class PileShapeEnumExtType["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#PileShapeEnumExtType'>ConcretePile</a>"]{
+
 ```
 <div align="center"><b>Cross-section view of ConcretePile</b></div>
 <div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/a7a5aafd-4b96-471b-b32c-fe6421d28d3e" width="400"></div>
