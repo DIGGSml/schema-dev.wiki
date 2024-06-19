@@ -4,7 +4,7 @@
 classDiagram
 direction LR
 AbstractLinearInstallation <|-- AbstractPile
-AbstractPile <|-- SteelHPile
+AbstractPile <|-- SteelPipePile
 class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
 + gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
