@@ -7,7 +7,6 @@
 - [Rock Grouting](https://github.com/DIGGSml/diggs-schema/wiki/Rock-Grouting-Schema-Development)
 - [Deep Foundation Extensions](https://github.com/DIGGSml/diggs-schema/wiki/Deep-Foundations)
    - Pile Objects
-      - [Properties Common To All Pile Objects](https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects)
       - [SteelHPile](https://github.com/DIGGSml/schema-dev/wiki/SteelHPile)
       - [SteelPipePile](https://github.com/DIGGSml/schema-dev/wiki/SteelPipePile)
       - [ConcretePile](https://github.com/DIGGSml/schema-dev/wiki/ConcretePile)
