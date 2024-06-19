@@ -53,6 +53,7 @@ class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properti
 }
 class SteelPipePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelPipePile#Properties-specific-to-SteelPipePile'>SteelPipePile</a>"]{
 + wallThickness:LengthMeasure [0..1]
++ openEnded:boolean [1]
 + concreteFilled:boolean [0..1]
 + soilPlugDepth:LengthMeasure [0..1]
 + soilPlugElevation:PointLocation [0..1]
@@ -67,6 +68,7 @@ class SteelPipePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelPi
 |                                                          Property or Attribute Name<br/>Type                                                          	| Definition 	| Cardinality 	|   	|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|---	|
 |   wallThickness<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)   	|            	| 0..1        	|   	|
+|                                        openEnded<br/>[boolean](https://www.w3.org/TR/xmlschema-2/#boolean)                                       	|            	| 1        	|   	|
 |                                        concreteFilled<br/>[boolean](https://www.w3.org/TR/xmlschema-2/#boolean)                                       	|            	| 0..1        	|   	|
 |   soilPlugDepth<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)   	|            	| 0..1        	|   	|
 | soilPlugElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt) 	|            	| 0..1        	|   	|
