@@ -1,5 +1,5 @@
 ### **SteelHPile** inherits from AbstractPile, which in turn inherits from AbstractInstallation as follows:
-<div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/dae2af54-522a-4843-85e8-1af5d51a34ca" width="500"></div>
+<div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/d83fbf93-5dc9-48d6-a6c7-6f307aff5eec" width="500"></div>
 
 ```mermaid 
 classDiagram
