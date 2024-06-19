@@ -1,4 +1,68 @@
-### In addition to the inherited properties, the **SteelPipePile** object contains the following additional properties:
+### The SteelPipePile object is a concrete representation of a steel pipe pile, and inherits properties from AbstractInstallation and AbstractPile
+(Click on links in the diagram to view details of the properties)
+```mermaid 
+classDiagram
+direction LR
+AbstractLinearInstallation <|-- AbstractPile
+AbstractPile <|-- SteelHPile
+class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
++ gml:id:ID [1]
++ gml:description:StringOrRefType [0..1]
++ gml:identifier:CodeWithAuthorityType [0..1]
++ gml:name:Codetype [1..*]
++ internalIdentifier:CodeWithAuthorityType [0..1]
++ status:CodeType [0..1]
++ implementationStatus:CodeType [0..1]
++ associatedFile:AssociatedFile [0..*]
++ role:Role [0..*]
++ remark:Remark [0..*]
++ investigationTarget:InvestigationTargetEnumExtType [1..*]
++ projectRef:FeatureReferenceType [1]
++ originalProjectRef:FeatureReferenceType [0..1]
++ associatedProjectRef:FeatureReferenceType [0..*]
++ programRef:FeatureReferenceType [0..1]
++ environment:Environment [0..*]
++ otherSamplingFeatureProperty:Parameter [0..*]
++ locality:Locality [0..1]
++ referencePoint:PointLocation [1]
++ localCoordinates:LocalCoordinate [0..1]
++ centerline:LinearExtent [1..*]
++ linearReferencing:LinearSpatialReferenceSystem  [1..*]
++ plunge:PlaneAngleMeasure [0..1]
++ bearing:BearingType [0..1]
++ samplingFeatureRef:FeatureReferenceType [1]
++ installationConstructionEvent:InstallationEvent [0..*]
+}
+class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects#AbstractPile'>AbstractPile</a>"]{
++ whenInstalled:TimeInterval [0..1]
++ groundSurfaceElevation:PointLocation [1]
++ cutoffElevation:PointLocation [1]
++ jettingElevation:PointLocation [0..1]
++ totalPileLength:LengthMeasure [0..1]
++ tipDeviationNorth:LengthMeasure [0..1]
++ tipDeviationEast:LengthMeasure [0..1]
++ weightPerLength:ForcePerLength [0..1]
++ lengthAboveGS:LengthMeasure [0..1]
++ lengthBelowGS:LengthMeasure [0..1]
++ lengthNonFriction:LengthMeasure [0..1]
++ intervalData:IntervalData [1..*]
++ productionPile:boolean [0..1]
++ testPile:boolean [0..1]
++ nominalCapacity:ForceMeasure [0..1]
++ finalTipElevation:LengthMeasure [0..1]
+}
+class SteelPipePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelPipePile#Properties-specific-to-SteelPipePile'>SteelPipePile</a>"]{
++ wallThickness:LengthMeasure [0..1]
++ concreteFilled:boolean [0..1]
++ soilPlugDepth:LengthMeasure [0..1]
++ soilPlugElevation:PointLocation [0..1]
++ splices:Splice [0..*]
+}
+```
+<div align="center">Cross-section view of SteePipePile</div>
+<div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/51fc66eb-8da0-4fab-a4ca-5a691f968e48" width="400"></div>
+
+### Properties specific to SteelPipePile:
 
 |                                                          Property or Attribute Name<br/>Type                                                          	| Definition 	| Cardinality 	|   	|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|---	|
