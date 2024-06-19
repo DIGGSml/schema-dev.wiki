@@ -1,5 +1,5 @@
 ### The SteelHPile object is a concrete representation of a steel H-pile, and inherits properties from AbstractInstallation and AbstractPile
-(Click on links in the diagram to view details of the properties)
+(Click on links in the diagram to view details of the properties of each object)
 ```mermaid 
 classDiagram
 direction LR
