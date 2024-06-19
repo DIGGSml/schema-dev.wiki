@@ -1,4 +1,5 @@
-### **SteelHPile** inherits from AbstractPile, which in turn inherits from AbstractInstallation as follows:
+### UML Diagram showing SteelHPile object and its ancestors
+(Click on links to view details of properties)
 ```mermaid 
 classDiagram
 direction LR
@@ -57,6 +58,7 @@ class SteelHPile{
 + splices:Splice [0..*]
 }
 ```
+###Cross-section view of SteelHPile
 <div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/d83fbf93-5dc9-48d6-a6c7-6f307aff5eec" width="500"></div>
 
 
