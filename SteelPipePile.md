@@ -1,4 +1,4 @@
-### The SteelPipePile object is a concrete representation of a steel pipe pile, and inherits properties from AbstractInstallation and AbstractPile
+### The SteelPipePile object is a concrete representation of a steel pipe pile, and inherits properties from AbstractLinearInstallation and AbstractPile
 (Click on links in the diagram to view details of the properties of each object)
 ```mermaid 
 classDiagram
@@ -6,6 +6,7 @@ direction LR
 AbstractLinearInstallation <|-- AbstractPile
 AbstractPile <|-- SteelPipePile
 class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
+<<abstract>>
 + gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
 + gml:identifier:CodeWithAuthorityType [0..1]
@@ -34,6 +35,7 @@ class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev
 + installationConstructionEvent:InstallationEvent [0..*]
 }
 class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects#AbstractPile'>AbstractPile</a>"]{
+<<abstract>>
 + whenInstalled:TimeInterval [0..1]
 + groundSurfaceElevation:PointLocation [1]
 + cutoffElevation:PointLocation [1]
