@@ -51,7 +51,7 @@ class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properti
 + nominalCapacity:ForceMeasure [0..1]
 + finalTipElevation:LengthMeasure [0..1]
 }
-class ConcretePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelHPile#Properties-specific-to-ConcretePile'>ConcretePile</a>"]{
+class ConcretePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#Properties-specific-to-ConcretePile'>ConcretePile</a>"]{
 + shape:PileShapeEnumExtType [0..1]
 + hollowWidth:LengthMeasure [0..1]
 + wallThickness:LengthMeasure [0..1]
