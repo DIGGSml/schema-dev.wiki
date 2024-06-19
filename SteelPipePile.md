@@ -59,7 +59,7 @@ class SteelPipePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelPi
 + splices:Splice [0..*]
 }
 ```
-<div align="center">**Cross-section view of SteePipePile**</div>
+<div align="center" weight="bold">Cross-section view of SteePipePile</div>
 <div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/51fc66eb-8da0-4fab-a4ca-5a691f968e48" width="400"></div>
 
 ### Properties specific to SteelPipePile:
