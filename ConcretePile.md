@@ -65,7 +65,10 @@ class ConcretePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Concrete
 + soilPlugElevation:LengthMeasure [0..1]
 + splices:Splice [0..*]}
 
-class PileShapeEnumExtType["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#PileShapeEnumExtType'>ConcretePile</a>"]{
+class PileShapeEnumExtType["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#PileShapeEnumExtType'>PileShapeEnumExtType
+</a>"]{
+<<union>>
+}
 
 ```
 <div align="center"><b>Cross-section view of ConcretePile</b></div>
@@ -85,7 +88,7 @@ class PileShapeEnumExtType["<a href='https://github.com/DIGGSml/schema-dev/wiki/
 |                                            splices<br/>[SpliceArrayPropertyType](#SpliceArrayPropertyType)                                            	|            	| 0..1        	| 
 
 ### PileShapeEnumExtType
-#### This type is an enumerated list of terms with the following values:
+#### This type is an enumerated list of terms that are a union of PileShapeEnumType and OtherNameType:
 |      Value      	| Definition 	|
 |:---------------:	|:---------------:|
 | circular closed 	|            	|
