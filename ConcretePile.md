@@ -1,4 +1,4 @@
-### The ConcretePile object is a concrete representation of a concrete pile, and inherits properties from AbstractInstallation and AbstractPile
+### The ConcretePile object is a concrete representation of a concrete pile, and inherits properties from AbstractLinearInstallation and AbstractPile
 (Click on links in the diagram to view details of the properties of each object)
 ```mermaid 
 classDiagram
@@ -35,6 +35,7 @@ class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev
 + installationConstructionEvent:InstallationEvent [0..*]
 }
 class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects#AbstractPile'>AbstractPile</a>"]{
+<<abstract>>
 + whenInstalled:TimeInterval [0..1]
 + groundSurfaceElevation:PointLocation [1]
 + cutoffElevation:PointLocation [1]
