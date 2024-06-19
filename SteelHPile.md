@@ -58,7 +58,7 @@ class SteelHPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelHPile
 + splices:Splice [0..*]
 }
 ```
-<div align="center">Cross-section view of SteelHPile</div>
+<div align="center"><b>Cross-section view of SteelHPile</b></div>
 <div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/d83fbf93-5dc9-48d6-a6c7-6f307aff5eec" width="400"></div>
 
 
