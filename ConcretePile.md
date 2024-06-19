@@ -61,7 +61,8 @@ class ConcretePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelHPi
 + splices:Splice [0..*]}
 ```
 <div align="center"><b>Cross-section view of ConcretePile</b></div>
-<div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/681b3aac-053c-442a-a557-f7ef3c884f07" width="400"></div>
+<div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/a7a5aafd-4b96-471b-b32c-fe6421d28d3e" width="400"></div>
+
 
 
 ### Properties specific to ConcretePile:
