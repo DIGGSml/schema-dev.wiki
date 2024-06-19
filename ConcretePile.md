@@ -70,6 +70,21 @@ class PileShapeEnumExtType["<a href='https://github.com/DIGGSml/schema-dev/wiki/
 <<union>>
 }
 
+class PileShapeEnumType{
+<<enumeration>>
+square solid
+square hollow
+circular closed
+circular open
+hexagonal
+octagonal
+}
+
+class OtherNameType{
+<<enumeration>>
+Other: .[2,]
+}
+
 ```
 <div align="center"><b>Cross-section view of ConcretePile</b></div>
 <div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/a7a5aafd-4b96-471b-b32c-fe6421d28d3e" width="400"></div>
