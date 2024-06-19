@@ -1,4 +1,6 @@
 ### **SteelHPile** inherits from AbstractPile, which in turn inherits from AbstractInstallation as follows:
+![SteelHPile](https://github.com/DIGGSml/schema-dev/assets/26747679/dae2af54-522a-4843-85e8-1af5d51a34ca)
+
 ```mermaid 
 classDiagram
 direction LR
