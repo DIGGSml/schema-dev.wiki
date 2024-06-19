@@ -51,7 +51,7 @@ class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properti
 + nominalCapacity:ForceMeasure [0..1]
 + finalTipElevation:LengthMeasure [0..1]
 }
-class SteelHPile["<a href='#Properties-specific-to-SteelHPile'>SteelHPile</a>"]{
+class SteelHPile["<a href='#Properties-specific-to-SteelHPile:'>SteelHPile</a>"]{
 + flangeLength:LengthMeasure [0..1]
 + flangeThickness:LengthMeasure [0..1]
 + webThickness:LengthMeasure [0..1]
