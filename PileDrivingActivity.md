@@ -28,42 +28,17 @@ class AbstractConstructionActivity["<a href='https://github.com/DIGGSml/schema-d
 + otherConstructionActivityProperty:Parameter [0..*]
 + activityDateTime:TimeInterval [0..1]
 }
-class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects#AbstractPile'>AbstractPile</a>"]{
-<<abstract>>
-+ whenInstalled:TimeInterval [0..1]
-+ groundSurfaceElevation:PointLocation [1]
-+ cutoffElevation:PointLocation [1]
-+ jettingElevation:PointLocation [0..1]
-+ totalPileLength:LengthMeasure [0..1]
-+ tipDeviationNorth:LengthMeasure [0..1]
-+ tipDeviationEast:LengthMeasure [0..1]
-+ weightPerLength:ForcePerLength [0..1]
-+ lengthAboveGS:LengthMeasure [0..1]
-+ lengthBelowGS:LengthMeasure [0..1]
-+ lengthNonFriction:LengthMeasure [0..1]
-+ intervalData:IntervalData [1..*]
-+ productionPile:boolean [0..1]
-+ testPile:boolean [0..1]
-+ nominalCapacity:ForceMeasure [0..1]
-+ finalTipElevation:LengthMeasure [0..1]
-}
-class SteelHPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelHPile#Properties-specific-to-SteelHPile'>SteelHPile</a>"]{
-+ flangeLength:LengthMeasure [0..1]
-+ flangeThickness:LengthMeasure [0..1]
-+ webThickness:LengthMeasure [0..1]
-+ splices:Splice [0..*]
-}
-class Splice["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#splicearraypropertytype'>Splice</a>"]{
-+ @gml:id [0..1]
-+ spliceNumber:positiveInteger [0..1]
-+ spliceType:CodeType [0..1]
-+ spliceLocation:PointLocation [1]
-}
-```
-<div align="center"><b>Cross-section view of SteelHPile</b></div>
-<div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/d83fbf93-5dc9-48d6-a6c7-6f307aff5eec" width="400"></div>
+class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects#AbstractPile'>AbstractPile</a>"]{
++ totalDrivenLength:LengthMeasure [0..1]
++ preDrillDepth:LengthMeasure [0..1]
++ preDrillDiameter:LengthMeasure [0..1]
++ plumbCheck:boolean [0..1]
++ plumbCheckDirection:PlaneAngleMeasure [0..1]
++ pileDrivingRecord:PileDrivingRecord|SaximeterRecord [0..*]
++ vibrationRecord:VibrationRecord [0..*]
++ pdaRecord:PDARecord [0..*]}
 
-### Properties specific to SteelHPile:
+### Properties specific to PileDrivingActivity:
 |                                                                                Property Name<br/>Type                                                                                	| Definition                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    	| Cardinality 	|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------	|
 |                    totalDrivenLength<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)                   	|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               	| 0..1        	|
