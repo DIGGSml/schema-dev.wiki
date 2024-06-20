@@ -6,7 +6,7 @@ direction LR
 AbstractLinearInstallation <|-- AbstractPile
 AbstractPile <|-- ConcretePile
 ConcretePile -- PileShapeEnumExtType
-Splice "0..*" --* "1" SteelPipePile 
+Splice "0..*" --* "1" ConcretePile 
 PileShapeEnumExtType -- PileShapeEnumType
 PileShapeEnumExtType -- OtherNameType
 class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
