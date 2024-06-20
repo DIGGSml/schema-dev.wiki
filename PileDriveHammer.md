@@ -41,6 +41,8 @@ class PileDriveHammer["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileD
 + blowsPerMinuteMin:positiveInteger [0..1]
 + blowsPerMinuteMax:positiveInteger [0..1]
 }
+```
+### Properties specific to PileDriveHammer:
 |                                                       Property or Attribute Name<br/>Type                                                       	| Definition 	| Cardinality 	|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|
 |          hammerKind<br/>[gml:CodeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType)         	|            	| 0..1        	|
