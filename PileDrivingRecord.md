@@ -66,6 +66,20 @@ class DriveRecordProperty["<a href='https://github.com/DIGGSml/schema-dev/wiki/P
 + qualifier:Qualifier [0..*]
 + samplingRate:ReciprocalTimeMeasure [0..1]
 }
+
+class Cushion["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#cushionpropertytype'>Cushion</a>"]{
++ @gml:id:ID [0..1]
++ gml:description:StringOrRefType [0..1]
++ gml:identifier:CodeWithAuthorityType [0..1]
++ gml:name:CodeType [0..*]+ status:CodeType [0..1]
++ remark:Remark [0..*]
++ cushionElement:CushionElelment [0..*]
++ totalThicknessBeforeDrive:LengthMeasure [0..1]
++ totalThicknessAfterDrive:LengthMeasure [0..1]
++ areaBeforeDrive:AreaMeasure [0..1]
++ areaAfterDrive:AreaMeasure [0..1]
++ coefficientOfRestitution:restriction of double (0..1]
+}
 ```
 ### Properties specific to PileDrivingRecord:
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
