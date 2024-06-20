@@ -5,6 +5,7 @@ classDiagram
 direction LR
 AbstractLinearInstallation <|-- AbstractPile
 AbstractPile <|-- SteelHPile
+Splice "0..*" --* "1" SteelHPile 
 class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
 <<abstract>>
 + @gml:id:ID [1]
@@ -68,7 +69,6 @@ class Splice["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#s
 ```
 <div align="center"><b>Cross-section view of SteelHPile</b></div>
 <div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/d83fbf93-5dc9-48d6-a6c7-6f307aff5eec" width="400"></div>
-
 
 ### Properties specific to SteelHPile:
 
