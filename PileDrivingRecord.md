@@ -6,6 +6,8 @@ direction LR
 PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
 PileDrivingRecord "1" *-- "1" PileDrivingRecordResultSet
 PileDrivingRecordPropertyParameters "1" --* "1" PileDrivingRecordResultSet
+DriveRecordProperty "0..*" --* "1" PileDrivingRecordPropertyParameters "1" --* "1" 
+
 class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
  
 }
@@ -45,7 +47,8 @@ class DriveRecordProperty["<a href='https://github.com/DIGGSml/schema-dev/wiki/P
 + gml:identifier:CodeWithAuthorityType [0..1]
 + gml:name:CodeType [0..*]
 + status:CodeType [0..1]
-+ remark:Remark [0..*]+ @index:integer [1]
++ remark:Remark [0..*]
++ @index:integer [1]
 + propertyName:CodeType [0..1]
 + typeData:PropertyDataTypeEnumType [1]
 + propertyClass:CodeWithAuthorityType [1]
