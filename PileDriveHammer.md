@@ -1,11 +1,11 @@
-### The PileDruveHammer object is a concrete representation of a pile driving hammer, and inherits properties from AbstractPilingEquipment.
+### The PileDriveHammer object is a concrete representation of a pile driving hammer, and inherits properties from AbstractPilingEquipment.
 (Click on links in the diagram to view details of the properties of each object)
 ```mermaid 
 classDiagram
 direction LR
 AbstractEquipment <|-- AbstractPilingEquipment
 AbstractPilingEquipment <|-- PileDriveHammer
-class AbstractEquipment["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-common-to-all-Pile-Driving-Equipment-Objects'</a>"]{
+class AbstractEquipment["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-common-to-all-Pile-Driving-Equipment-Objects'>AbstractEquipment</a>"]{
 <<abstract>>
 + @gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
@@ -27,7 +27,7 @@ class AbstractEquipment["<a href='https://github.com/DIGGSml/schema-dev/wiki/Pro
 class AbstractPilingEquipment{
 <<abstract>>
 }
-class PileDriveHammer["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer#Properties-specific-to-PileDriveHammer</a>"]{
+class PileDriveHammer["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer#Properties-specific-to-PileDriveHammer'>PileDriveHammer</a>"]{
 + hammerKind:CodeType [0..1]
 + hammerType:CodeType [0..1]
 + hammerAction:CodeType [0..1]
