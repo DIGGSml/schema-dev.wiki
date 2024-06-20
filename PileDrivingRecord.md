@@ -4,6 +4,8 @@
 classDiagram
 direction LR
 PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
+PileDrivingRecordResultSet "1" --* "1" PileDrivingRecord
+PileDrivingRecordPropertyParameters "1" --* "1" PileDrivingRecordResultSet
 class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
  
 }
@@ -26,6 +28,11 @@ class PileDrivingRecord["<a href='https://github.com/DIGGSml/schema-dev/wiki/Pil
 + driveHammerEndSetting:double [0..1]
 + pressureAtHammer:PressureMeasure [0..1]
 + lastBlowsData:LastBlowsData [0..*]
+}
+
+class PileDrivingRecordResultSet{
++ driveRecordPropertyParameters:DriveRecordPropertyParameters [1]
++ dataValues:CoordinatesType [1]
 }
 ```
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
