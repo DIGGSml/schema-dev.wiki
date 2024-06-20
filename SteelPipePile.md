@@ -62,6 +62,13 @@ class SteelPipePile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelPi
 + soilPlugElevation:PointLocation [0..1]
 + splices:Splice [0..*]
 }
+class Splice["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#splicearraypropertytype'>Splice</a>"]{
++ @gml:id [0..1]
++ spliceNumber:positiveInteger [0..1]
++ spliceType:CodeType [0..1]
++ spliceLocation:PointLocation [1]
+}
+
 ```
 <div align="center"><b>Cross-section view of SteePipePile</b></div>
 <div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/51fc66eb-8da0-4fab-a4ca-5a691f968e48" width="400"></div>
