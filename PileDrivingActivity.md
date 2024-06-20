@@ -5,34 +5,28 @@ classDiagram
 direction LR
 AbstractConstructionActivity <|-- PileDrivingActivity
 PileDrivingActivity "1" o-- "0..1" PileDrivingRecord
-class AbstractConstructionActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
+class AbstractConstructionActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Construction-Activities'>AbstractConstructionActivity</a>"]{
 <<abstract>>
 + @gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
 + gml:identifier:CodeWithAuthorityType [0..1]
-+ gml:name:Codetype [1..*]
++ gml:name:CodeType [0..*]
 + internalIdentifier:CodeWithAuthorityType [0..1]
 + status:CodeType [0..1]
 + implementationStatus:CodeType [0..1]
 + associatedFile:AssociatedFile [0..*]
 + role:Role [0..*]
 + remark:Remark [0..*]
-+ investigationTarget:InvestigationTargetEnumExtType [1..*]
++ investigationTarget:InvestigationTargetEnumType [1]
 + projectRef:FeatureReferenceType [1]
-+ originalProjectRef:FeatureReferenceType [0..1]
-+ associatedProjectRef:FeatureReferenceType [0..*]
++ samplingFeatureRef:FeatureReferenceType [0..1]
 + programRef:FeatureReferenceType [0..1]
-+ environment:Environment [0..*]
-+ otherSamplingFeatureProperty:Parameter [0..*]
-+ locality:Locality [0..1]
-+ referencePoint:PointLocation [1]
-+ localCoordinates:LocalCoordinate [0..1]
-+ centerline:LinearExtent [1..*]
-+ linearReferencing:LinearSpatialReferenceSystem  [1..*]
-+ plunge:PlaneAngleMeasure [0..1]
-+ bearing:BearingType [0..1]
-+ samplingFeatureRef:FeatureReferenceType [1]
-+ installationConstructionEvent:InstallationEvent [0..*]
++ programSpecificationRef:FeatureReferenceType [0..1]
++ constructionMethod:Specification [0..*]
++ constructionEnvironment:Environment [0..*]
++ equpment:AbstractEquipment [0..*]
++ otherConstructionActivityProperty:Parameter [0..*]
++ activityDateTime:TimeInterval [0..1]
 }
 class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects#AbstractPile'>AbstractPile</a>"]{
 <<abstract>>
