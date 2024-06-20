@@ -59,7 +59,12 @@ class SteelHPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelHPile
 + webThickness:LengthMeasure [0..1]
 + splices:Splice [0..*]
 
-class Splice
+class Splice["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#splicearraypropertytype'>Splice</a>"]{
++ @gml:id [0..1]
++ spliceNumber:positiveInteger [0..1]
++ spliceType:CodeType [0..1]
++ spliceLocation:PointLocation [1]
+}
 }
 ```
 <div align="center"><b>Cross-section view of SteelHPile</b></div>
