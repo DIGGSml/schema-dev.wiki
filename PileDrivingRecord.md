@@ -5,7 +5,7 @@ classDiagram
 direction LR
 PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
 class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
-dada
+
 }
 ```
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
