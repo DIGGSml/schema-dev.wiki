@@ -4,7 +4,7 @@
 classDiagram
 direction LR
 PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
-PileDrivingRecordResultSet "1" --* "1" PileDrivingRecord
+PileDrivingRecord "1" *-- "1" PileDrivingRecordResultSet
 PileDrivingRecordPropertyParameters "1" --* "1" PileDrivingRecordResultSet
 class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
  
