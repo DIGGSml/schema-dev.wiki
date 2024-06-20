@@ -5,59 +5,41 @@ classDiagram
 direction LR
 AbstractEquipment <|-- AbstractPilingEquipment
 AbstractPilingEquipment <|-- PileDriveHammer
-class AbstractEquipment["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
+class AbstractEquipment["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-common-to-all-Pile-Driving-Equipment-Objects'</a>"]{
 <<abstract>>
-+ gml:id:ID [1]
++ @gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
 + gml:identifier:CodeWithAuthorityType [0..1]
-+ gml:name:Codetype [1..*]
++ gml:name:CodeType [0..*]
 + internalIdentifier:CodeWithAuthorityType [0..1]
 + status:CodeType [0..1]
 + implementationStatus:CodeType [0..1]
 + associatedFile:AssociatedFile [0..*]
 + role:Role [0..*]
 + remark:Remark [0..*]
-+ investigationTarget:InvestigationTargetEnumExtType [1..*]
-+ projectRef:FeatureReferenceType [1]
-+ originalProjectRef:FeatureReferenceType [0..1]
-+ associatedProjectRef:FeatureReferenceType [0..*]
-+ programRef:FeatureReferenceType [0..1]
-+ environment:Environment [0..*]
-+ otherSamplingFeatureProperty:Parameter [0..*]
-+ locality:Locality [0..1]
-+ referencePoint:PointLocation [1]
-+ localCoordinates:LocalCoordinate [0..1]
-+ centerline:LinearExtent [1..*]
-+ linearReferencing:LinearSpatialReferenceSystem  [1..*]
-+ plunge:PlaneAngleMeasure [0..1]
-+ bearing:BearingType [0..1]
-+ samplingFeatureRef:FeatureReferenceType [1]
-+ installationConstructionEvent:InstallationEvent [0..*]
++ class:CodeType [0..1]
++ make:DiggsStringType [0..1]
++ modelNumber:DiggsStringType [0..1]
++ serialNumber:DiggsStringType [0..1]
++ calibrationAuditTrail:Calibration [0..*]
++ otherEquipmentProperty:Parameter [0..*]
 }
-class AbstractPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects#AbstractPile'>AbstractPile</a>"]{
+class AbstractPilingEquipment{
 <<abstract>>
-+ whenInstalled:TimeInterval [0..1]
-+ groundSurfaceElevation:PointLocation [1]
-+ cutoffElevation:PointLocation [1]
-+ jettingElevation:PointLocation [0..1]
-+ totalPileLength:LengthMeasure [0..1]
-+ tipDeviationNorth:LengthMeasure [0..1]
-+ tipDeviationEast:LengthMeasure [0..1]
-+ weightPerLength:ForcePerLength [0..1]
-+ lengthAboveGS:LengthMeasure [0..1]
-+ lengthBelowGS:LengthMeasure [0..1]
-+ lengthNonFriction:LengthMeasure [0..1]
-+ intervalData:IntervalData [1..*]
-+ productionPile:boolean [0..1]
-+ testPile:boolean [0..1]
-+ nominalCapacity:ForceMeasure [0..1]
-+ finalTipElevation:LengthMeasure [0..1]
 }
-class SteelHPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelHPile#Properties-specific-to-SteelHPile'>SteelHPile</a>"]{
-+ flangeLength:LengthMeasure [0..1]
-+ flangeThickness:LengthMeasure [0..1]
-+ webThickness:LengthMeasure [0..1]
-+ splices:Splice [0..*]
+class PileDriveHammer["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer#Properties-specific-to-PileDriveHammer</a>"]{
++ hammerKind:CodeType [0..1]
++ hammerType:CodeType [0..1]
++ hammerAction:CodeType [0..1]
++ ratedEnergy:EnergyMeasure [0..1]
++ ratedStroke:LengthMeasure [0..1]
++ ramWeight:ForceMeasure [0..1]
++ hammerWeight:ForceMeasure [0..1]
++ anvilWeight:ForceMeasure [0..1]
++ pistonArea:AreaMeasure [0...1]
++ strikerPlate:StrikerPlate [0..1]
++ blowsPerMinuteMin:positiveInteger [0..1]
++ blowsPerMinuteMax:positiveInteger [0..1]
 }
 |                                                       Property or Attribute Name<br/>Type                                                       	| Definition 	| Cardinality 	|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|
