@@ -3,32 +3,8 @@
 ```mermaid 
 classDiagram
 direction LR
-AbstractConstructionActivity <|-- PileDrivingActivity
 PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
-PileDrivingActivity "1" *-- "0..1" VibrationRecord
-PileDrivingActivity "1" *-- "0..1" PDARecord
-class AbstractConstructionActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Construction-Activities'>AbstractConstructionActivity</a>"]{
-<<abstract>>
-+ @gml:id:ID [1]
-+ gml:description:StringOrRefType [0..1]
-+ gml:identifier:CodeWithAuthorityType [0..1]
-+ gml:name:CodeType [0..*]
-+ internalIdentifier:CodeWithAuthorityType [0..1]
-+ status:CodeType [0..1]
-+ implementationStatus:CodeType [0..1]
-+ associatedFile:AssociatedFile [0..*]
-+ role:Role [0..*]
-+ remark:Remark [0..*]
-+ investigationTarget:InvestigationTargetEnumType [1]
-+ projectRef:FeatureReferenceType [1]
-+ samplingFeatureRef:FeatureReferenceType [0..1]
-+ programRef:FeatureReferenceType [0..1]
-+ programSpecificationRef:FeatureReferenceType [0..1]
-+ constructionMethod:Specification [0..*]
-+ constructionEnvironment:Environment [0..*]
-+ equpment:AbstractEquipment [0..*]
-+ otherConstructionActivityProperty:Parameter [0..*]
-+ activityDateTime:TimeInterval [0..1]
+class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
 }
 ```
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
