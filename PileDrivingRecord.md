@@ -38,6 +38,31 @@ class PileDrivingRecordResultSet["<a href='https://github.com/DIGGSml/schema-dev
 class PileDrivingRecordPropertyParameters["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#piledrivingrecordpropertyinfopropertytype'>PileDrivingRecordPropertyParameters</a>"]{
 + properties:DriveRecordProperty [0..*]
 }
+
+class DriveRecordProperty["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#valuearraypropertytype'>DriveRecordProperty</a>"]{
++ @gml:id:ID [1]
++ gml:description:StringOrRefType [0..1]
++ gml:identifier:CodeWithAuthorityType [0..1]
++ gml:name:CodeType [0..*]
++ status:CodeType [0..1]
++ remark:Remark [0..*]+ @index:integer [1]
++ propertyName:CodeType [0..1]
++ typeData:PropertyDataTypeEnumType [1]
++ propertyClass:CodeWithAuthorityType [1]
++ uom:AllUnits [0..1]
++ atTemperature:ThermodynamicTemperatureMeasure [0..1]
++ measurementAxisBearing:PlaneAngleMeasure [0..1]
++ nullValue:NullDataType [0..1]
++ context:DiggsStringType [0..1]
++ correctionUsed:CodeType [0..*]
++ measurementTechnique:DescriptorMethodEnumType [0..1]
++ detector: Detector [0..1]
++ detectorRef:ReferenceType [0..1]
++ detectionLimits:Limit [0..*]
++ reportable:boolean [0..1]
++ qualifier:Qualifier [0..*]
++ samplingRate:ReciprocalTimeMeasure [0..1]
+
 ```
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------	|
