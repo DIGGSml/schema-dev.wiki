@@ -1,4 +1,36 @@
-### The PileDrivingRecord object contains the following properties:
+### The PileDrivingActivity object is a concrete representation of a construction activity, and inherits properties from AbstractConstructionActivity
+(Click on links in the diagram to view details of the properties of each object)
+```mermaid 
+classDiagram
+direction LR
+AbstractConstructionActivity <|-- PileDrivingActivity
+PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
+PileDrivingActivity "1" *-- "0..1" VibrationRecord
+PileDrivingActivity "1" *-- "0..1" PDARecord
+class AbstractConstructionActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Construction-Activities'>AbstractConstructionActivity</a>"]{
+<<abstract>>
++ @gml:id:ID [1]
++ gml:description:StringOrRefType [0..1]
++ gml:identifier:CodeWithAuthorityType [0..1]
++ gml:name:CodeType [0..*]
++ internalIdentifier:CodeWithAuthorityType [0..1]
++ status:CodeType [0..1]
++ implementationStatus:CodeType [0..1]
++ associatedFile:AssociatedFile [0..*]
++ role:Role [0..*]
++ remark:Remark [0..*]
++ investigationTarget:InvestigationTargetEnumType [1]
++ projectRef:FeatureReferenceType [1]
++ samplingFeatureRef:FeatureReferenceType [0..1]
++ programRef:FeatureReferenceType [0..1]
++ programSpecificationRef:FeatureReferenceType [0..1]
++ constructionMethod:Specification [0..*]
++ constructionEnvironment:Environment [0..*]
++ equpment:AbstractEquipment [0..*]
++ otherConstructionActivityProperty:Parameter [0..*]
++ activityDateTime:TimeInterval [0..1]
+}
+```
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------	|
 |      pileTipLocation<br/>[LocationPropertyType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_LocationPropertyType.html#LocationPropertyType)      	| A reference to either a PointLocation, MultiPointLocation, LinearExtent or MultiCurve object containing the coordinate(s)of the pile tip location for this driving record. 	| 1           	|
