@@ -34,6 +34,8 @@ class PileDrivingRecordResultSet["<a href='https://github.com/DIGGSml/schema-dev
 + driveRecordPropertyParameters:DriveRecordPropertyParameters [1]
 + dataValues:CoordinatesType [1]
 }
+
+class PileDrivingRecordPropertyParameters["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#piledrivingrecordresultspropertytype'>PileDrivingRecordResultSet</a>"]{
 ```
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------	|
