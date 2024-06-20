@@ -58,6 +58,8 @@ class SteelHPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelHPile
 + flangeThickness:LengthMeasure [0..1]
 + webThickness:LengthMeasure [0..1]
 + splices:Splice [0..*]
+
+class Splice
 }
 ```
 <div align="center"><b>Cross-section view of SteelHPile</b></div>
