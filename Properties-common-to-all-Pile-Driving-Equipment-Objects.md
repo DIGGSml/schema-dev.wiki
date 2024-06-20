@@ -1,4 +1,4 @@
-## AbstractEquipment/AbstractPilineEquipment
+## AbstractEquipment/AbstractPilingEquipment
 ### All piling equipment objects inherit properties from AbstractPilingEquipment, a spectialization of AbstractEquipment. These properties are as follows:
 
 |                                                                    Property or Attribute Name<br/>Type                                                                    	| Definition                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    	| Cardinality 	|   	|
