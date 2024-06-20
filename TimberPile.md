@@ -57,10 +57,10 @@ class TimberPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/TimberPile
 + timberType:CodeType [0..1]
 }
 ```
-<div align="center"><b>Cross-section view of SteePipePile</b></div>
+<div align="center"><b>Cross-section view of TimberPile</b></div>
 <div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/51fc66eb-8da0-4fab-a4ca-5a691f968e48" width="400"></div>
 
-### Properties specific to SteelPipePile:
+### Properties specific to TimberPile:
 |                                                          Property or Attribute Name<br/>Type                                                          	| Definition 	| Cardinality 	|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|
 |                                                [gml:CodeType](https://diggsml.org/docs/latest/gml3_2Profile_diggs_xsd_Complex_Type_gml_CodeType.html#CodeType)                                                	|            	| 0..1        	|
