@@ -5,6 +5,8 @@ classDiagram
 direction LR
 AbstractConstructionActivity <|-- PileDrivingActivity
 PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
+PileDrivingActivity "1" *-- "0..1" VibrationRecord
+PileDrivingActivity "1" *-- "0..1" PdaRecord
 class AbstractConstructionActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Construction-Activities'>AbstractConstructionActivity</a>"]{
 <<abstract>>
 + @gml:id:ID [1]
