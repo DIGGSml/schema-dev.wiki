@@ -7,7 +7,7 @@ AbstractLinearInstallation <|-- AbstractPile
 AbstractPile <|-- SteelHPile
 class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
 <<abstract>>
-+ gml:id:ID [1]
++ @gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
 + gml:identifier:CodeWithAuthorityType [0..1]
 + gml:name:Codetype [1..*]
@@ -58,13 +58,12 @@ class SteelHPile["<a href='https://github.com/DIGGSml/schema-dev/wiki/SteelHPile
 + flangeThickness:LengthMeasure [0..1]
 + webThickness:LengthMeasure [0..1]
 + splices:Splice [0..*]
-
+}
 class Splice["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#splicearraypropertytype'>Splice</a>"]{
 + @gml:id [0..1]
 + spliceNumber:positiveInteger [0..1]
 + spliceType:CodeType [0..1]
 + spliceLocation:PointLocation [1]
-}
 }
 ```
 <div align="center"><b>Cross-section view of SteelHPile</b></div>
