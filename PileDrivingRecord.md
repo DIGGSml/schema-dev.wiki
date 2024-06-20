@@ -7,7 +7,27 @@ PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
 class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
  
 }
-```
+```class PileDrivingRecord["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord'>PileDrivingRecord</a>"]{
++ @gml:id:ID [1]
++ pileTipLocation:AbstractGeometry|LinearExtent [1]
++ driveRecordResults:DriveRecordResultSet [1]
++ hammer:PileDriveHammer [0..1]
++ hammerCushion:Cushion [0..1]
++ pileCap:PileCap [0..1]
++ pileCushion:Cushion [0..1]
++ driveInterval:LinearExtent [0..1]
++ initiationTime:TimePositionType [0..1]
++ endTime:TimePositionType [0..1]
++ totalElapsedTime:TimeMeasure [0..1]
++ totalLengthPlacedInLeads:LengthMeasure [0...1]
++ pdaPerformed:boolean [0..1]
++ safety:boolean [0..1]
++ driveHammerStartSetting:double [0..1]
++ driveHammerEndSetting:double [0..1]
++ pressureAtHammer:PressureMeasure [0..1]
++ lastBlowsData:LastBlowsData [0..*]
+}
+
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------	|
 |      pileTipLocation<br/>[LocationPropertyType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_LocationPropertyType.html#LocationPropertyType)      	| A reference to either a PointLocation, MultiPointLocation, LinearExtent or MultiCurve object containing the coordinate(s)of the pile tip location for this driving record. 	| 1           	|
