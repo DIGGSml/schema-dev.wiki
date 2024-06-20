@@ -28,7 +28,7 @@ class AbstractConstructionActivity["<a href='https://github.com/DIGGSml/schema-d
 + otherConstructionActivityProperty:Parameter [0..*]
 + activityDateTime:TimeInterval [0..1]
 }
-class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects#AbstractPile'>PileDrivingRecord</a>"]{
+class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity#Properties-specific-to-PileDrivingActivity'>PileDrivingActivity</a>"]{
 + totalDrivenLength:LengthMeasure [0..1]
 + preDrillDepth:LengthMeasure [0..1]
 + preDrillDiameter:LengthMeasure [0..1]
