@@ -39,7 +39,6 @@ class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/P
 + pdaRecord:PDARecord [0..*]}
 
 class PileDrivingRecord["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord'>PileDrivingRecord</a>"]{
-Inherited Properties from PileDrivingRecordBaseType
 + @gml:id:ID [1]
 + pileTipLocation:AbstractGeometry|LinearExtent [1]
 + driveRecordResults:DriveRecordResultSet [1]
