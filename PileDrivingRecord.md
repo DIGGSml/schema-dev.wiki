@@ -8,6 +8,7 @@ PileDrivingRecord "1" *-- "1" PileDrivingRecordResultSet
 PileDrivingRecordResultSet "1" *-- "1" PileDrivingRecordPropertyParameters
 PileDrivingRecordPropertyParameters "1" *-- "0..*" DriveRecordProperty
 PileDrivingRecord "1" *-- "0..1" Cushion 
+Cushion "1" *-- "0..*" CushionElement
 
 class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
  
@@ -80,6 +81,15 @@ class Cushion["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRe
 + areaBeforeDrive:AreaMeasure [0..1]
 + areaAfterDrive:AreaMeasure [0..1]
 + coefficientOfRestitution:restriction of double (0..1]
+}
+
+class CushionElement["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#cushionelementpropertytype'>CushionElement</a>"
+]{
++ @gml:id:ID [0..1]
++ material:CodeType [0..1]
++ noLayers:integer [0..1]
++ thickness:LengthMeasure [0..1]
++ elasticModulus:ForcePerArea [0..1]
 }
 ```
 ### Properties specific to PileDrivingRecord:
