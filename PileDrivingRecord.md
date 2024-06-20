@@ -5,6 +5,7 @@ classDiagram
 direction LR
 PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
 PileDriveHammer "0..1" --o "1" PileDrivingRecord
+PileCap "0..1" --o "1" PileDrivingRecord
 PileDrivingRecord "1" *-- "1" PileDrivingRecordResultSet
 PileDrivingRecordResultSet "1" *-- "1" PileDrivingRecordPropertyParameters
 PileDrivingRecordPropertyParameters "1" *-- "0..*" DriveRecordProperty
@@ -15,6 +16,8 @@ PileDrivingRecord "1" *-- "0..*" LastBlowsData
 class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
  
 }
+
+
 class PileDrivingRecord["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord'>PileDrivingRecord</a>"]{
 + @gml:id:ID [1]
 + pileTipLocation:AbstractGeometry|LinearExtent [1]
@@ -103,6 +106,11 @@ class LastBlowsData["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDri
 class PileDriveHammer["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer'>PileDriveHammer</a>"]{
  
 }
+
+class PileCap["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileCap'>PileCap</a>"]{
+ 
+}
+
 ```
 ### Properties specific to PileDrivingRecord:
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
