@@ -21,6 +21,7 @@
    - Pile Driving Activity Objects
       - [PileDrivingActivity](https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity)
           - [PileDrivingRecord](https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord)
+              - [Measurement properties](https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord-Measurement-Properties)
           - PDARecord (not yet implemented)
           - VibrationRecord (not yet implemented)
       - CastInPlaceActivity (not yet implemented)
