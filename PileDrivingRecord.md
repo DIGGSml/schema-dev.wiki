@@ -30,7 +30,7 @@ class PileDrivingRecord["<a href='https://github.com/DIGGSml/schema-dev/wiki/Pil
 + lastBlowsData:LastBlowsData [0..*]
 }
 
-class PileDrivingRecordResultSet["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#PileDrivingRecordResultsPropertyType'>PileDrivingRecordResultSet</a>"]{
+class PileDrivingRecordResultSet["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#piledrivingrecordresultspropertytype'>PileDrivingRecordResultSet</a>"]{
 + driveRecordPropertyParameters:DriveRecordPropertyParameters [1]
 + dataValues:CoordinatesType [1]
 }
