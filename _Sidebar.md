@@ -16,7 +16,6 @@
 
 
    - Pile Driving Equipment Objects
-      - [Properties Common To All Pile Driving Equipment Objects](https://github.com/DIGGSml/schema-dev/wiki/Properties-common-to-all-Pile-Driving-Equipment-Objects)
       - [PileDriveHammer](https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer)
       - [PileCap](https://github.com/DIGGSml/schema-dev/wiki/PileCap)
    - Pile Driving Activity Objects
