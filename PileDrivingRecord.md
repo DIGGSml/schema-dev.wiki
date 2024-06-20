@@ -75,7 +75,7 @@ class Cushion["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRe
 + gml:identifier:CodeWithAuthorityType [0..1]
 + gml:name:CodeType [0..*]+ status:CodeType [0..1]
 + remark:Remark [0..*]
-+ cushionElement:CushionElelment [0..*]
++ cushionElement:CushionElement [0..*]
 + totalThicknessBeforeDrive:LengthMeasure [0..1]
 + totalThicknessAfterDrive:LengthMeasure [0..1]
 + areaBeforeDrive:AreaMeasure [0..1]
@@ -83,8 +83,7 @@ class Cushion["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRe
 + coefficientOfRestitution:restriction of double (0..1]
 }
 
-class CushionElement["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#cushionelementpropertytype'>CushionElement</a>"
-]{
+class CushionElement["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#cushionelementpropertytype'>CushionElement</a>"]{
 + @gml:id:ID [0..1]
 + material:CodeType [0..1]
 + noLayers:integer [0..1]
