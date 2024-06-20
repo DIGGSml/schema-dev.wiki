@@ -92,8 +92,7 @@ class CushionElement["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDr
 + elasticModulus:ForcePerArea [0..1]
 }
 
-class LastBlowsData["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#lastblowsdatapropertytype'>CushionElement</a>"]
-{
+class LastBlowsData["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#lastblowsdatapropertytype'>LasrBlowsData</a>"]{
 + gml:id:ID [0..1]
 + lastBlowsDistance:LengthMeasure[1]
 + blowCount:positiveInteger [0..1]
