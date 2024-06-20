@@ -1,4 +1,4 @@
-## AbstractInstallation
+## AbstractLinearInstallation
 ### Pile objects belong to the Installation object class and therefore inherit the following properties from the AbstractLinearInstallation object:
 
 |                                                                                                 Property or Attribute Name<br/>Type                                                                                                 	| Definition                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    	| Cardinality 	|   	|
