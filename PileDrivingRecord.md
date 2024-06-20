@@ -1,4 +1,4 @@
-### The PileDrivingActivity object is a concrete representation of a construction activity, and inherits properties from AbstractConstructionActivity
+### The PileDrivingRecord object contains observations collected manually (or with a Saximeter) during the pile driving operations
 (Click on links in the diagram to view details of the properties of each object)
 ```mermaid 
 classDiagram
