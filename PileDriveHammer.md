@@ -42,7 +42,7 @@ class PileDriveHammer["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileD
 + blowsPerMinuteMin:positiveInteger [0..1]
 + blowsPerMinuteMax:positiveInteger [0..1]
 }
-class StrikerPlate["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer#StrikerPlatePropertyType'{
+class StrikerPlate["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer#StrikerPlatePropertyType']{
 + @gml.id:ID [0..1]
 + weight:ForceMeasure [0..1]
 + diameter:LengthMeasure [0..1]
