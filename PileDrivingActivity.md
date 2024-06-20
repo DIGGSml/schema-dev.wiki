@@ -60,6 +60,12 @@ class PileDrivingRecord["<a href='https://github.com/DIGGSml/schema-dev/wiki/Pil
 + pressureAtHammer:PressureMeasure [0..1]
 + lastBlowsData:LastBlowsData [0..*]
 }
+class PDARecord{
+Not yet implemented
+}
+class VibrationRecord{
+Not yet implemented
+}
 ```
 ### Properties specific to PileDrivingActivity:
 |                                                                                Property Name<br/>Type                                                                                	| Definition                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    	| Cardinality 	|
