@@ -10,7 +10,7 @@ PileShapeEnumExtType -- PileShapeEnumType
 PileShapeEnumExtType -- OtherNameType
 class AbstractLinearInstallation["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-Common-To-All-Pile-Objects'>AbstractLinearInstallation</a>"]{
 <<abstract>>
-+ gml:id:ID [1]
++ @gml:id:ID [1]
 + gml:description:StringOrRefType [0..1]
 + gml:identifier:CodeWithAuthorityType [0..1]
 + gml:name:Codetype [1..*]
@@ -83,6 +83,12 @@ octagonal
 class OtherNameType{
 <<enumeration>>
 Other: .[2,]
+}
+class Splice["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#splicearraypropertytype'>Splice</a>"]{
++ @gml:id [0..1]
++ spliceNumber:positiveInteger [0..1]
++ spliceType:CodeType [0..1]
++ spliceLocation:PointLocation [1]
 }
 
 ```
