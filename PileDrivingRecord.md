@@ -27,7 +27,7 @@ class PileDrivingRecord["<a href='https://github.com/DIGGSml/schema-dev/wiki/Pil
 + pressureAtHammer:PressureMeasure [0..1]
 + lastBlowsData:LastBlowsData [0..*]
 }
-
+```
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------:	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------	|
 |      pileTipLocation<br/>[LocationPropertyType](https://diggsml.org/docs/latest/Kernel_xsd_Complex_Type_diggs_LocationPropertyType.html#LocationPropertyType)      	| A reference to either a PointLocation, MultiPointLocation, LinearExtent or MultiCurve object containing the coordinate(s)of the pile tip location for this driving record. 	| 1           	|
