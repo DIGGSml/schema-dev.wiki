@@ -9,6 +9,7 @@ PileDrivingRecordResultSet "1" *-- "1" PileDrivingRecordPropertyParameters
 PileDrivingRecordPropertyParameters "1" *-- "0..*" DriveRecordProperty
 PileDrivingRecord "1" *-- "0..1" Cushion 
 Cushion "1" *-- "0..*" CushionElement
+PileDrivingRecord "1" *-- "0..*" LastBlowsData
 
 class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
  
@@ -90,6 +91,8 @@ class CushionElement["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDr
 + thickness:LengthMeasure [0..1]
 + elasticModulus:ForcePerArea [0..1]
 }
+
+class LastBlowsData["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord#cushionelementpropertytype'>CushionElement</a>"]{
 ```
 ### Properties specific to PileDrivingRecord:
 |                                                                       Property Name<br/>Type                                                                       	| Definition                                                                                                                                                                 	| Cardinality 	|
