@@ -5,6 +5,7 @@ classDiagram
 direction LR
 AbstractEquipment <|-- AbstractPilingEquipment
 AbstractPilingEquipment <|-- PileDriveHammer
+StrikerPlate "0..1" --* "1" PileDriveHammer
 class AbstractEquipment["<a href='https://github.com/DIGGSml/schema-dev/wiki/Properties-common-to-all-Pile-Driving-Equipment-Objects'>AbstractEquipment</a>"]{
 <<abstract>>
 + @gml:id:ID [1]
@@ -40,6 +41,12 @@ class PileDriveHammer["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileD
 + strikerPlate:StrikerPlate [0..1]
 + blowsPerMinuteMin:positiveInteger [0..1]
 + blowsPerMinuteMax:positiveInteger [0..1]
+}
+class StrikerPlate["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDriveHammer#StrikerPlatePropertyType'{
++ @gml.id:ID [0..1]
++ weight:ForceMeasure [0..1]
++ diameter:LengthMeasure [0..1]
++ thickness:LengthMeasure [0..1]
 }
 ```
 ### Properties specific to PileDriveHammer:
