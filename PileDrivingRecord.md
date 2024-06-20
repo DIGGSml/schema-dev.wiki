@@ -6,7 +6,7 @@ direction LR
 PileDrivingActivity "1" *-- "0..1" PileDrivingRecord
 PileDrivingRecord "1" *-- "1" PileDrivingRecordResultSet
 PileDrivingRecordResultSet "1" *-- "1" PileDrivingRecordPropertyParameters
-PileDrivingRecordPropertyParameters "1" --* "0..*" DriveRecordProperty
+PileDrivingRecordPropertyParameters "1" *-- "0..*" DriveRecordProperty
 PileDrivingRecord "1" *-- "0..1" Cushion 
 
 class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingActivity'>PileDrivingActivity</a>"]{
