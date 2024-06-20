@@ -34,9 +34,31 @@ class PileDrivingActivity["<a href='https://github.com/DIGGSml/schema-dev/wiki/P
 + preDrillDiameter:LengthMeasure [0..1]
 + plumbCheck:boolean [0..1]
 + plumbCheckDirection:PlaneAngleMeasure [0..1]
-+ pileDrivingRecord:PileDrivingRecord|SaximeterRecord [0..*]
++ pileDrivingRecord:PileDrivingRecord [0..*]
 + vibrationRecord:VibrationRecord [0..*]
 + pdaRecord:PDARecord [0..*]}
+
+class PileDrivingRecord["<a href='https://github.com/DIGGSml/schema-dev/wiki/PileDrivingRecord'>PileDrivingRecord</a>"]{
+Inherited Properties from PileDrivingRecordBaseType
++ @gml:id:ID [1]
++ pileTipLocation:AbstractGeometry|LinearExtent [1]
++ driveRecordResults:DriveRecordResultSet [1]
++ hammer:PileDriveHammer [0..1]
++ hammerCushion:Cushion [0..1]
++ pileCap:PileCap [0..1]
++ pileCushion:Cushion [0..1]
++ driveInterval:LinearExtent [0..1]
++ initiationTime:TimePositionType [0..1]
++ endTime:TimePositionType [0..1]
++ totalElapsedTime:TimeMeasure [0..1]
++ totalLengthPlacedInLeads:LengthMeasure [0...1]
++ pdaPerformed:boolean [0..1]
++ safety:boolean [0..1]
++ driveHammerStartSetting:double [0..1]
++ driveHammerEndSetting:double [0..1]
++ pressureAtHammer:PressureMeasure [0..1]
++ lastBlowsData:LastBlowsData [0..*]
+}
 ```
 ### Properties specific to PileDrivingActivity:
 |                                                                                Property Name<br/>Type                                                                                	| Definition                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    	| Cardinality 	|
