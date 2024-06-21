@@ -11,7 +11,7 @@ The effort to extend the schema is based on best practices, experience with vari
 
 Use the panel on the right for more details on each category. The link to the high-level diagram is provided below.
 
-**[Deep Foundations DIGGS Diagram](https://lucid.app/documents/view/d27aa88a-361f-4edb-93fc-4bdc445f9e27)**
+**[Deep Foundations DIGGS Diagram on Lucidchart](https://lucid.app/documents/view/d27aa88a-361f-4edb-93fc-4bdc445f9e27)**
 
 Working document for definitions is hosted [here](https://haleyaldrich-my.sharepoint.com/:x:/p/nmachairas/EeXq7y1xFuRGgDS3G_B7E6cBlMOyhcFeTvgueKRWAl7_Rg?e=9OQv7u), however, it is now outdated since the work has been tracked within this wiki. Use the panel on the right for the relevant pages.
 
