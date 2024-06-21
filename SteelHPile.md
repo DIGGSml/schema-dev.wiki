@@ -71,14 +71,40 @@ class Splice["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#s
 + spliceLocation:PointLocation [1]
 }
 ```
+
 <div align="center"><b>Cross-section view of SteelHPile</b></div>
 <div align="center"><img src="https://github.com/DIGGSml/schema-dev/assets/26747679/d83fbf93-5dc9-48d6-a6c7-6f307aff5eec" width="400"></div>
 
 ### Properties specific to SteelHPile:
 
-|                                                         Property or Attribute Name<br/>Type                                                         	| Definition 	| Cardinality 	| 
-|:---------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|
-|   flangeLength<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)  	|            	| 0..1        	| 
-| flangeThickness<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt) 	|            	| 0..1        	| 
-|   webThickness<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)  	|            	| 0..1        	| 
-|                                            splices<br/>[SpliceArrayPropertyType](https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#SpliceArrayPropertyType)                                           	|            	| 0..1        	| 
+
+
+| Property or Attribute Name (Type)                                                                                                                           | Definition                                                                                                                                       | Cardinality |
+|:---------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
+| flangeLength ([eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt))   | The length of the flange, measured parallel to the web of the H-pile.                                                                             | 0..1         |
+| flangeThickness ([eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)) | The thickness of the flange, measured perpendicular to the web of the H-pile.                                                                   | 0..1         |
+| webThickness ([eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt))     | The thickness of the web, measured perpendicular to the flanges of the H-pile.                                                                 | 0..1         |
+| splices ([SpliceArrayPropertyType](https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#SpliceArrayPropertyType))                                | An array that describes the location and type of any splices that join multiple H-pile segments together to create a longer pile. | 0..1         |
+
+**Key Points:**
+
+* **Cardinality:** The "0..1" cardinality means that each of these properties is optional for a given H-pile. You might have some H-piles with all properties defined, and others where only a subset is relevant.
+* **Data Types:** The linked data types provide very specific information about how these properties should be formatted and measured. It's essential to adhere to these types to ensure data consistency and interoperability with other systems. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
