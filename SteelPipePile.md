@@ -1,6 +1,6 @@
 ### The SteelPipePile object is a concrete representation of a steel pipe pile, and inherits properties from AbstractLinearInstallation and AbstractPile
 
-For comments/feedback on the elements below or to propose properties that are missing, create a post at the **[Deep Foundations: Schema Discussion](https://github.com/orgs/DIGGSml/discussions/1)**.
+For comments/feedback on the elements below or to propose properties that are missing, create a post on the **[Deep Foundations: Schema Discussion](https://github.com/orgs/DIGGSml/discussions/1)**.
 
 *(Click on links in the diagram to view details of the properties of each object)*
 
