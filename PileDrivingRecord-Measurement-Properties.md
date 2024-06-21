@@ -1,5 +1,10 @@
 ### The following are observed properties that may be recorded on as part of a pile driving record. The code value is used as part of the propertyClass property within a DriveRecordProperty object.
 
+
+For comments/feedback on the elements below or to propose properties that are missing, create a post at the **[Deep Foundations: Schema Discussion](https://github.com/orgs/DIGGSml/discussions/1)**.
+
+
+
 | ID            	| Name                  	| Description                                                                                                                                                         	| DataType 	| QuantityClass 	|
 |---------------	|-----------------------	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------	|----------	|---------------	|
 | blow_count    	| Blow Count            	| The number of strikes of the hammer against the pile for a distance given by pen_increment                                                                          	| integer  	| dimensionless 	|
