@@ -1,5 +1,9 @@
 ### The PileDriveHammer object is a concrete representation of a pile driving hammer, and inherits properties from AbstractPilingEquipment.
-(Click on links in the diagram to view details of the properties of each object)
+
+For comments/feedback on the elements below or to propose properties that are missing, create a post at the **[Deep Foundations: Schema Discussion](https://github.com/orgs/DIGGSml/discussions/1)**.
+
+*(Click on links in the diagram to view details of the properties of each object)*
+
 ```mermaid 
 classDiagram
 direction LR
