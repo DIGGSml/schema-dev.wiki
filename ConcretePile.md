@@ -103,27 +103,39 @@ class Splice["<a href='https://github.com/DIGGSml/schema-dev/wiki/ConcretePile#s
 
 
 ### Properties specific to ConcretePile:
-|                                                          Property or Attribute Name<br/>Type                                                          	| Definition 	| Cardinality 	|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------:	|------------	|-------------	|
-|                                                shape<br/>[PileShapeEnumExtType](#PileShapeEnumExtType)                                                	|            	| 0..1        	|
-|    hollowWidth<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)    	|            	| 0..1        	|
-|   wallThickness<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)   	|            	| 0..1        	|
-|     sideLength<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)    	|            	| 0..1        	|
-|   soilPlugDepth<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)   	|            	| 0..1        	|
-| soilPlugElevation<br/>[eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt) 	|            	| 0..1        	|
-|                                            splices<br/>[SpliceArrayPropertyType](#SpliceArrayPropertyType)                                            	|            	| 0..1        	| 
+
+
+| Property or Attribute Name (Type)                                                                                                                           | Definition                                                                                                                                          | Cardinality |
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
+| shape ([PileShapeEnumExtType](#PileShapeEnumExtType))                                                                                                    | Describes the cross-sectional shape of the pile (e.g., square, octagonal, round).                                                                  | 0..1         |
+| hollowWidth ([eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt))   | The width of the hollow core (if applicable), measured perpendicular to the outer faces of the pile.                                                | 0..1         |
+| wallThickness ([eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt))   | The thickness of the pile wall, measured perpendicular to the outer faces of the pile.                                                               | 0..1         |
+| sideLength ([eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt))    | The length of one side of the pile if the pile has a square cross-section, measured parallel to the outer faces of the pile.                           | 0..1         |
+| soilPlugDepth ([eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt))    | The depth to which soil has plugged the pile during driving, measured from the top of the pile.                                                        | 0..1         |
+| soilPlugElevation ([eml:LengthMeasureExt](https://diggsml.org/docs/latest/MeasureType_xsd_Complex_Type_eml_LengthMeasureExt.html#LengthMeasureExt)) | The elevation of the soil plug within the pile, measured relative to a reference datum.                                                              | 0..1         |
+| splices ([SpliceArrayPropertyType](#SpliceArrayPropertyType))                                                                                           | An array that describes the location and type of any splices that join multiple pile segments together to create a longer pile.                  | 0..1         |
+
+**Key Points:**
+
+*   **Cardinality:** The "0..1" cardinality means that each of these properties is optional for a given concrete pile. You might have some piles with all properties defined, and others where only a subset is relevant.
+*   **Data Types:** The linked data types (e.g., `eml:LengthMeasureExt`) provide specific information about how these properties should be formatted and measured. It's crucial to adhere to these types to ensure data consistency.
+
+Please note that the `#PileShapeEnumExtType` and `#SpliceArrayPropertyType` are likely references to other parts of your documentation where these types are defined in more detail.
 
 ### PileShapeEnumExtType
 #### This type is an enumerated list of terms that are a union of PileShapeEnumType and OtherNameType:
-|      Value      	| Definition 	|
-|:---------------:	|:---------------:|
-| circular closed 	|            	|
-|  circular open  	|            	|
-|    hexagonal    	|            	|
-|    octagonal    	|            	|
-|  square hollow  	|            	|
-|   square solid  	|            	|
-|   Other: .{2,}  	|A value other than those in the list above can be entered by prefacing the value with "Other: "|
+
+| Value             | Definition                                                                                  |
+|:-------------------|:------------------------------------------------------------------------------------------:|
+| circular closed   | A concrete pile with a circular cross-section and no hollow core.                          |
+| circular open     | A concrete pile with a circular cross-section and a hollow core.                          |
+| hexagonal        | A concrete pile with a hexagonal (six-sided) cross-section.                                 |
+| octagonal        | A concrete pile with an octagonal (eight-sided) cross-section.                                |
+| square hollow    | A concrete pile with a square cross-section and a hollow core.                            |
+| square solid     | A concrete pile with a square cross-section and no hollow core.                            |
+| Other: .{2,}     | A value other than those in the list above can be entered by prefacing the value with "Other: " |
+
+
 ### SpliceArrayPropertyType
 #### Contains one or more Splice objects with the following properties:
 
