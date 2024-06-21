@@ -1,3 +1,10 @@
+
+For comments/feedback create a post on the **[Deep Foundations: Schema Discussion](https://github.com/orgs/DIGGSml/discussions/1)**.
+
+*(Click on links in the diagram to view details of the properties of each object)*
+
+
+
 > *Notes from meeting on April 26, 2024*
 
 
